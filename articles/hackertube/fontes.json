@@ -1,0 +1,19 @@
+[
+  {"citacao": "Karpathy, A. \"HackerTube\". 31 out 2026.", "url": "https://karpathy.bearblog.dev/hacker-tube/"},
+  {"citacao": "Discussão do HackerTube no Hacker News, 31 out 2026.", "url": "https://news.ycombinator.com/item?id=50319510"},
+  {"citacao": "TechCrunch. \"OpenAI co-founder Andrej Karpathy joins Anthropic's pre-training team\". 19 mai 2026.", "url": "https://techcrunch.com/2026/05/19/openai-co-founder-andrej-karpathy-joins-anthropics-pre-training-team/"},
+  {"citacao": "California DMV. Decisão sobre o marketing do \"Autopilot\" da Tesla. Dez 2025.", "url": "https://www.dmv.ca.gov/portal/?p=312464"},
+  {"citacao": "CNBC. \"California judge says Tesla engaged in deceptive Autopilot marketing\". 16 dez 2025.", "url": "https://www.cnbc.com/2025/12/16/california-judge-says-tesla-engaged-in-deceptive-autopilot-marketing-.html"},
+  {"citacao": "SAE International. J3016_202104: Taxonomy and Definitions for Terms Related to Driving Automation Systems for On-Road Motor Vehicles. 2021.", "url": "https://www.sae.org/standards/content/j3016_202104/"},
+  {"citacao": "Waymo. Pausa do serviço na baía de São Francisco por tempestade. Nov 2026.", "url": "https://waymo.com/blog/shorts/sfbasevereweather/"},
+  {"citacao": "Karpathy, A. \"Software Is Changing (Again)\". YC AI Startup School, 17 jun 2025.", "url": "https://www.youtube.com/watch?v=LCEmiRjPEtQ"},
+  {"citacao": "Karpathy, A. Post que cunha \"vibe coding\", 2 fev 2025 (reproduzido por Simon Willison).", "url": "https://simonwillison.net/2025/Feb/6/andrej-karpathy/"},
+  {"citacao": "Karpathy, A. \"Vibe coding MenuGen\". 27 abr 2025.", "url": null},
+  {"citacao": "Karpathy, A. \"Sequoia Ascent 2026 summary\". 30 abr 2026.", "url": "https://karpathy.bearblog.dev/sequoia-ascent-2026/"},
+  {"citacao": "Hitzig, Z. et al. \"Agentic Coding and Persistent Returns to Expertise\". Anthropic, 16 jun 2026.", "url": "https://www.anthropic.com/research/claude-code-expertise"},
+  {"citacao": "Perry, N., Srivastava, M., Kumar, D. & Boneh, D. \"Do Users Write More Insecure Code with AI Assistants?\". ACM CCS '23, 2023.", "url": "https://arxiv.org/abs/2211.03622"},
+  {"citacao": "Bainbridge, L. \"Ironies of Automation\". Automatica, 19(6), 775–779, 1983.", "url": "https://doi.org/10.1016/0005-1098(83)90046-8"},
+  {"citacao": "Shen, J. H. & Tamkin, A. \"How AI Assistance Impacts the Formation of Coding Skills\". Anthropic, 29 jan 2026.", "url": "https://www.anthropic.com/research/AI-assistance-coding-skills"},
+  {"citacao": "Willison, S. \"Vibe coding and agentic engineering are getting closer than I'd like\". 6 mai 2026.", "url": null},
+  {"citacao": "McCain, M. et al. \"Measuring AI Agent Autonomy in Practice\". Anthropic, 18 fev 2026.", "url": "https://www.anthropic.com/research/measuring-agent-autonomy"}
+]

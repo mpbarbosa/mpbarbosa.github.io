@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Diga o destino: programar com IA e o Tesla que ainda pede as mãos no volante (rascunho)</title>
+<link rel="stylesheet" href="../estilo.css">
+</head>
+<body>
+<main>
+<p class="voltar"><a href="../">← Rascunhos em revisão</a></p>
+<aside class="rascunho" role="note">
+<strong>Rascunho em revisão</strong> (v0.4, 29/11/2026). Este texto não está finalizado: o título é
+provisório e ele ainda vai ser cortado. Leia como rascunho e mande seus comentários ao autor.
+</aside>
+<article>
+<h1>Diga o destino: programar com IA e o Tesla que ainda pede as mãos no volante</h1>
+<p>Estudando o desenvolvimento com agentes de IA, tenho percebido que, à medida que os modelos
+evoluem, os prompts podem ser cada vez mais simples, e o agente assume cada vez mais
+responsabilidades. Há algo de contraditório nisso para quem acompanhou a engenharia de prompts:
+de um lado, prompts cuidadosamente construídos; de outro, agentes cada vez mais autônomos, que
+fazem mais com menos instrução.</p>
+<p>A contradição me deixou em dúvida sobre que caminho seguir. Escolher uma área de conhecimento e
+me aprofundar nela, para escrever prompts mais especializados? Ou seguir a tendência, com uma
+formação mais generalista, e deixar ao agente as responsabilidades que ele já consegue assumir?</p>
+<p>Foi durante essa reflexão que, no fim de outubro, encontrei um post curto de Andrej Karpathy
+(ex-diretor de IA da Tesla, cofundador da OpenAI e, desde maio, pesquisador da Anthropic) sobre uma
+manhã de sábado. Na noite anterior, ele tinha aberto o YouTube e encontrado o de sempre: miniaturas
+exageradas, recomendações repetidas, um feed que talvez sirva ao usuário médio mas não servia a
+ele. Então pediu a um agente de IA uma alternativa: um site só com vídeos que pessoas recomendaram
+em comentários do Hacker News. Cerca de duas horas depois, o HackerTube estava no ar, com domínio,
+servidor e segurança reforçada. Com as próprias mãos, ele criou uma chave de API, ligou um servidor
+e comprou um domínio. O resto, escreveu, foi conversa: ele só fala com o Claude, e o Claude faz
+tudo.</p>
+<p>Esse cenário me levou a uma analogia entre o vibe coding e os carros autônomos, para entender os
+limites do que é possível hoje. Entrar num Tesla, dizer o destino e cruzar os braços, esperando o
+caminho ser percorrido. Sentar diante do computador, dizer ao agente o que você quer e esperar que
+ele faça tudo sozinho. Nos dois casos, sobra ao humano o papel de monitor.</p>
+<p>E o carro não entrou nessa analogia por acaso. Na Tesla, entre 2017 e 2022, Karpathy esteve à
+frente da visão computacional do Autopilot. Passou anos tentando fazer exatamente isto: que o
+motorista dissesse para onde quer ir e o carro cuidasse do resto. Dá para ler o HackerTube como o
+dia em que o software chegou lá antes do carro. Você diz o destino, e a direção automatizada faz o
+trajeto.</p>
+<p>Eu uso o mesmo ferramental todos os dias, e a analogia me parece boa. Boa demais, talvez. Porque o
+carro que a gente imagina quando fala em "Tesla que dirige sozinho" não é o carro que a Tesla vende
+hoje.</p>
+<h2>O carro que existe</h2>
+<p>A imagem começou errada. Então vamos descobrir qual Tesla anda pelas ruas do mundo real antes de
+seguir com a comparação. Não é um carro que dirige sozinho. É um sistema de assistência ao
+motorista: mantém o carro na faixa, ajusta a velocidade, muda de faixa e, na versão mais completa,
+segue a rota até o destino. Mas o motorista precisa estar atento e pronto para assumir o controle a
+qualquer momento.</p>
+<p>Essa versão mais completa se chama <em>Full Self-Driving (Supervised)</em>. O parêntese não é enfeite. Em
+dezembro de 2025, o departamento de trânsito da Califórnia concluiu que o nome "Autopilot" enganava
+o consumidor; em fevereiro de 2026, a Tesla tinha abandonado o termo no estado americano e
+acrescentado o "(Supervised)" ao FSD.</p>
+<p>A escala da SAE, a referência do setor, ajuda a medir a distância entre a imagem e o produto. Ela
+tem seis níveis:</p>
+<ul>
+<li><strong>Nível 0, sem automação:</strong> o motorista faz tudo; o carro, no máximo, avisa ou freia numa
+  emergência.</li>
+<li><strong>Nível 1, assistência ao motorista:</strong> o sistema cuida da direção <em>ou</em> da velocidade, nunca das
+  duas ao mesmo tempo.</li>
+<li><strong>Nível 2, automação parcial:</strong> o sistema cuida da direção <em>e</em> da velocidade, mas o motorista
+  supervisiona o tempo todo e responde pelo que acontecer. É aqui que está o FSD (Supervised).</li>
+<li><strong>Nível 3, automação condicional:</strong> o sistema dirige em condições definidas, e o motorista pode
+  desviar a atenção, mas precisa assumir quando o carro pedir.</li>
+<li><strong>Nível 4, alta automação:</strong> o sistema dirige e resolve as próprias falhas, sem ninguém ao
+  volante, mas só numa área ou condição delimitada. É o caso dos robotáxis da Waymo.</li>
+<li><strong>Nível 5, automação total:</strong> o carro dirige em qualquer lugar e condição em que um humano
+  dirigiria. Não existe à venda.</li>
+</ul>
+<p>Os níveis não são uma nota de qualidade. Descrevem o que o fabricante projetou e, sobretudo, quem
+vigia a estrada em cada caso.</p>
+<p>O carro em que você só diz o destino também existe, mas é outro produto, de nível 4. Robotáxis, da
+Waymo e, desde 2025, da própria Tesla, circulam sem motorista em áreas delimitadas de algumas
+cidades.</p>
+<p>Não sou o primeiro a comparar agentes de código com carros autônomos; já há quem tenha copiado a
+escala da SAE para a programação. O que me interessa na comparação é outra coisa. A diferença
+decisiva entre o carro supervisionado e o robotáxi não é técnica. É de responsabilidade. No
+robotáxi, quem responde quando algo dá errado é a empresa que opera a frota. Em novembro, com uma
+tempestade chegando à baía de São Francisco, a Waymo simplesmente recolheu os carros. O passageiro
+não precisou fazer nada.</p>
+<p>Programar com um agente nunca é o segundo carro. Não existe uma empresa que assuma o volante
+quando o tempo fecha. O agente me deixa dizer o destino, mas quem responde pelo trajeto sou eu. É
+um nível 2 que o imaginário trata como nível 5, exatamente como o carro da garagem.</p>
+<p>Quem melhor conhece essa distância é o próprio Karpathy. Em 2025, numa palestra para fundadores de
+startups, ele lembrou de uma corrida sem nenhuma intervenção num carro autônomo, mais de uma
+década antes, e de como o problema ainda não estava resolvido. A demo é fácil, repetiria meses
+depois; o produto é difícil. Por isso pedia menos robôs autônomos de vitrine e mais "trajes do
+Homem de Ferro": ferramentas que ampliam quem as veste, com um controle de autonomia que o humano
+ajusta.</p>
+<h2>O destino não é um endereço</h2>
+<p>No carro, dizer o destino é a parte fácil. É um ponto no mapa, que já existe antes de você sair de
+casa. A dificuldade está no trajeto: o trânsito, o pedestre fora da faixa, a obra que não estava
+no mapa.</p>
+<p>No software, é quase o contrário. O destino não existe antes da viagem. Ele vai sendo decidido
+enquanto se anda, e decidir é a maior parte do trabalho.</p>
+<p>Basta reler o post com essa lente. O pedido do Karpathy cabe numa frase, mas a frase carrega
+decisões que não são do agente. A fonte seria o Hacker News, e não o Reddit ou uma lista de
+especialistas. As recomendações viriam de pessoas, e não de métricas de engajamento. Não haveria
+contas de usuário. Os dados poderiam ser exportados, para que outros entregassem o conjunto ao
+próprio agente e montassem a sua versão. Nada disso é trajeto. Tudo isso é destino. E nada disso
+veio do nada: saber que existe um conjunto público com todos os comentários do Hacker News, e
+intuir que eles filtrariam bem para um certo tipo de leitor, é repertório de anos.</p>
+<p>Não é só impressão. Em junho, pesquisadores da Anthropic analisaram sessões do Claude Code e
+encontraram uma divisão nítida: os usuários tomavam cerca de 70% das decisões de planejamento e só
+cerca de 20% das de execução. E a taxa de sucesso praticamente dobrava entre iniciantes e usuários
+com alguma experiência.</p>
+<p>A pergunta, então, muda. "A IA programa sozinha?" interessa menos do que "quem sabe dizer para
+onde ir?". E a resposta incômoda é que o "diga o destino" favorece justamente quem já sabia
+dirigir.</p>
+<h2>Chegar não é o mesmo que ter chegado</h2>
+<p>O carro sabe quando chegou. O GPS confere, a porta abre, você desce na calçada certa. Software pode
+chegar a um lugar que só se parece com o destino. A página abre, os vídeos tocam, e o erro fica
+guardado onde ninguém olhou: uma brecha de segurança, um caso de borda, uma conta de servidor que
+cresce sem aviso.</p>
+<p>O post do HackerTube não diz se alguém revisou ou testou o que o agente fez. E, numa resposta no
+Hacker News, Karpathy explicou que não publicou o código do servidor porque era uma bagunça. É uma
+honestidade que conta a favor dele, e que mostra a distância entre o carro estacionado na porta e o
+carro que você emprestaria a alguém.</p>
+<p>A literatura de automação chama isso de erro de omissão: o problema que passa porque o sistema
+não o sinalizou. Num experimento de 2023, pesquisadores de Stanford viram que pessoas com um
+assistente de IA escreveram código menos seguro do que as que trabalharam sem ele, e saíram mais
+convencidas de que o código estava seguro.</p>
+<p>Aqui, para ser justo, a analogia é dura demais com o código. No carro, retomar o controle é
+questão de segundos. Uma revisão de código não tem esse relógio, e o código tem marcha a ré:
+controle de versão, testes, revisão antes da produção. O risco não é a batida súbita. É o erro
+silencioso que atravessa a revisão porque ninguém olhou direito. O carro exige atenção contínua;
+o agente exige atenção deliberada, na hora certa. É menos dramático, e por isso mesmo mais fácil
+de pular.</p>
+<h2>Quem tira as mãos do volante desaprende a dirigir</h2>
+<p>Todo esse cenário me levou a outro artigo, só que bem mais antigo. Em 1983, muito antes de qualquer
+carro autônomo, a psicóloga Lisanne Bainbridge publicou "Ironies of Automation". Ela estudava
+operadores de salas de controle industriais, e a observação central continua atual: quando se
+automatiza um processo, o humano não sai de cena. O operador vira monitor e fica com o que sobrou,
+que costuma ser o mais difícil: vigiar um sistema que quase nunca erra e assumir o controle
+justamente quando ele erra.</p>
+<p>As duas metades são ingratas. Vigiar, porque ninguém sustenta a atenção por muito tempo diante de
+algo em que quase nada acontece. E porque, se o sistema decide mais rápido e com mais critérios do
+que o humano, conferir cada decisão fica impossível; resta julgar se o resultado parece aceitável.
+É a posição de quem recebe do agente, em minutos, um código que levaria dias para escrever.
+Assumir, porque a habilidade se perde com o desuso, e porque quem assume de repente não tem na
+cabeça o estado do sistema. Os operadores chegavam até meia hora antes do turno só para sentir
+como a planta estava. Quem abre pela primeira vez o código que o agente escreveu chega sem esses
+minutos.</p>
+<p>Ela notou ainda uma ironia de gerações: os monitores do seu tempo viviam da habilidade que tinham
+aprendido operando à mão, e os que viessem depois não a teriam. E deixou um alívio que vale para
+o código: sem pressão de tempo, concluiu, humanos resolvem bem problemas difíceis. É a razão de
+fundo da marcha a ré de que falei antes.</p>
+<p>Isso obriga a corrigir o começo. Chamei de vibe coding o gesto de dizer o destino e ficar de
+monitor. Mas, quando Karpathy cunhou o termo, em 2025, a ideia era esquecer que o código existe. O
+vibe coder, então, não é o monitor de Bainbridge. É o monitor que decidiu não vigiar, o que é
+razoável no projeto de fim de semana para o qual o termo nasceu. O risco é o hábito sair dele.</p>
+<p>Há sinais de que a perda de habilidade se repete no código. Em janeiro, a Anthropic publicou um
+experimento com engenheiros aprendendo uma biblioteca nova: quem usou IA foi pior num teste de
+compreensão, e a maior diferença apareceu na depuração, que é assumir o volante quando algo dá
+errado. Mas o resultado dependia do jeito de usar. Quem fazia perguntas para entender aprendia
+quase tanto quanto quem não usava IA. Quem só delegava aprendia bem menos.</p>
+<p>A pergunta, para quem programa, é desconfortável. Se o agente travar no meio do caminho, eu ainda
+sei dirigir este código? Saberia explicar a alguém por que o sistema faz o que faz? Num projeto de
+fim de semana, tudo bem se a resposta for não. Num sistema que outras pessoas usam, "não"
+significa que ninguém está ao volante.</p>
+<h2>Estacionamento vazio, estrada à noite</h2>
+<p>Nada disso torna o caso do Karpathy menos verdadeiro. O HackerTube é um projeto pessoal, feito numa
+manhã para resolver um incômodo de sexta à noite. Não guarda dados de ninguém, não cobra de
+ninguém. Se sair do ar, o prejuízo é uma noite sem bons vídeos. É um estacionamento vazio num
+domingo de manhã, e ali tirar as mãos do volante para ver até onde o sistema vai é razoável.</p>
+<p>E o carro está melhorando rápido. Em 2025, Karpathy contou que quase desistiu de outro projeto
+pessoal na hora de colocá-lo no ar: autenticação, pagamentos, chaves, servidor. O código tinha sido
+a parte fácil. Um ano e meio depois, colocar no ar foi justamente o que ele entregou ao agente.</p>
+<p>Só que a melhora tem um efeito colateral conhecido. Simon Willison, um dos programadores que mais
+escrevem sobre o tema, admitiu em maio que já não revisa cada linha nem em trabalho de produção.
+Ele chamou o fenômeno pelo nome que a análise de acidentes dá a ele: normalização do desvio.
+Cada viagem que dá certo aumenta a confiança, até a viagem que não dá.</p>
+<p>Um sistema em produção é outra estrada: dados de clientes, pagamentos, gente que depende daquilo
+às três da manhã. A mesma tecnologia, o mesmo gesto de dizer o destino, numa estrada à noite com
+chuva, onde o custo de um erro que ninguém viu é de outras pessoas. A pergunta antes de soltar o
+volante não é "o sistema consegue?". É "onde eu estou, e quem paga se ele errar?".</p>
+<h2>Supervisionado</h2>
+<p>Isso não é argumento para não usar. A pesquisa sobre automação é tão dura com quem desconfia de
+tudo quanto com quem confia em tudo; o alvo é a confiança calibrada pelo que o sistema realmente
+faz. E parece ser assim que os experientes já trabalham. Num levantamento da Anthropic de
+fevereiro, quem acumulava mais sessões aprovava automaticamente mais ações do agente e, ao mesmo
+tempo, o interrompia com mais frequência. Soltava mais o volante e olhava mais a estrada.</p>
+<p>Em abril, o próprio Karpathy escreveu que quem programa continua responsável pelo seu software,
+como sempre foi. É uma frase sem brilho, e talvez a mais importante de tudo o que ele publicou
+sobre o assunto. Ela não contradiz o HackerTube. Só lembra que o nome já está no letreiro do
+carro: supervisionado.</p>
+<p>E a dúvida do começo, aprofundar-se numa área ou seguir pelo caminho generalista? Bainbridge abre
+o próprio texto com uma ironia que responde em parte: quanto mais avançado o sistema automático,
+mais crucial pode ser a contribuição do humano. Os prompts ficam mais simples, mas dizer o destino
+e perceber que o trajeto saiu errado continuam exigindo conhecer a estrada. O conhecimento não
+precisa ser estreito. Precisa ser fundo o bastante para reconhecer o erro quando ele aparece. A
+autonomia do agente não dispensa a perícia. Muda o lugar onde ela é gasta.</p>
+<p>Programar com IA hoje não é ser levado. É dirigir de outro jeito. O trabalho saiu do volante e
+foi para dois lugares que a imagem do Tesla esconde: a escolha do destino e o olhar na estrada.</p>
+<hr />
+<p><em>Uma ressalva honesta: vários dos estudos citados aqui vêm da Anthropic, que faz o Claude Code, e o
+próprio Karpathy trabalha lá desde maio. Este texto foi escrito em parceria com o Claude. Leia os
+números e os elogios ao agente com esse desconto. As fontes estão <a href="#fontes">no fim da página</a>.</em></p>
+<section id="fontes">
+<h2>Fontes</h2>
+<ul>
+<li><a href="https://karpathy.bearblog.dev/hacker-tube/">Karpathy, A. &quot;HackerTube&quot;. 31 out 2026.</a></li>
+<li><a href="https://news.ycombinator.com/item?id=50319510">Discussão do HackerTube no Hacker News, 31 out 2026.</a></li>
+<li><a href="https://techcrunch.com/2026/05/19/openai-co-founder-andrej-karpathy-joins-anthropics-pre-training-team/">TechCrunch. &quot;OpenAI co-founder Andrej Karpathy joins Anthropic&#x27;s pre-training team&quot;. 19 mai 2026.</a></li>
+<li><a href="https://www.dmv.ca.gov/portal/?p=312464">California DMV. Decisão sobre o marketing do &quot;Autopilot&quot; da Tesla. Dez 2025.</a></li>
+<li><a href="https://www.cnbc.com/2025/12/16/california-judge-says-tesla-engaged-in-deceptive-autopilot-marketing-.html">CNBC. &quot;California judge says Tesla engaged in deceptive Autopilot marketing&quot;. 16 dez 2025.</a></li>
+<li><a href="https://www.sae.org/standards/content/j3016_202104/">SAE International. J3016_202104: Taxonomy and Definitions for Terms Related to Driving Automation Systems for On-Road Motor Vehicles. 2021.</a></li>
+<li><a href="https://waymo.com/blog/shorts/sfbasevereweather/">Waymo. Pausa do serviço na baía de São Francisco por tempestade. Nov 2026.</a></li>
+<li><a href="https://www.youtube.com/watch?v=LCEmiRjPEtQ">Karpathy, A. &quot;Software Is Changing (Again)&quot;. YC AI Startup School, 17 jun 2025.</a></li>
+<li><a href="https://simonwillison.net/2025/Feb/6/andrej-karpathy/">Karpathy, A. Post que cunha &quot;vibe coding&quot;, 2 fev 2025 (reproduzido por Simon Willison).</a></li>
+<li>Karpathy, A. &quot;Vibe coding MenuGen&quot;. 27 abr 2025.</li>
+<li><a href="https://karpathy.bearblog.dev/sequoia-ascent-2026/">Karpathy, A. &quot;Sequoia Ascent 2026 summary&quot;. 30 abr 2026.</a></li>
+<li><a href="https://www.anthropic.com/research/claude-code-expertise">Hitzig, Z. et al. &quot;Agentic Coding and Persistent Returns to Expertise&quot;. Anthropic, 16 jun 2026.</a></li>
+<li><a href="https://arxiv.org/abs/2211.03622">Perry, N., Srivastava, M., Kumar, D. &amp; Boneh, D. &quot;Do Users Write More Insecure Code with AI Assistants?&quot;. ACM CCS &#x27;23, 2023.</a></li>
+<li><a href="https://doi.org/10.1016/0005-1098(83)90046-8">Bainbridge, L. &quot;Ironies of Automation&quot;. Automatica, 19(6), 775–779, 1983.</a></li>
+<li><a href="https://www.anthropic.com/research/AI-assistance-coding-skills">Shen, J. H. &amp; Tamkin, A. &quot;How AI Assistance Impacts the Formation of Coding Skills&quot;. Anthropic, 29 jan 2026.</a></li>
+<li>Willison, S. &quot;Vibe coding and agentic engineering are getting closer than I&#x27;d like&quot;. 6 mai 2026.</li>
+<li><a href="https://www.anthropic.com/research/measuring-agent-autonomy">McCain, M. et al. &quot;Measuring AI Agent Autonomy in Practice&quot;. Anthropic, 18 fev 2026.</a></li>
+</ul>
+</section>
+</article>
+</main>
+</body>
+</html>
