@@ -92,13 +92,14 @@ no mapa.</p>
 <p>No software, é quase o contrário. O destino não existe antes de começar a viagem. Iniciamos o
 desenvolvimento sem saber ao certo aonde estamos indo. O destino vai sendo decidido enquanto se
 anda, e decidir é a maior parte do trabalho.</p>
-<p>Vale separar três coisas que a imagem do "diga o destino" junta. O destino é o que se quer
-construir, para quem, e o que conta como pronto. O caminho é a abordagem para chegar lá: como obter
-os dados, em que etapas o problema se divide, que peças se juntam. O trajeto é percorrer esse
-caminho: escrever o código, rodar os comandos, pôr no ar. No carro de nível 2, o motorista diz o
-destino, o GPS escolhe o caminho e o sistema faz o trajeto, com o motorista vigiando. Com um
-agente, quem percorre quase todo o trajeto é ele, e muitas vezes é ele quem propõe o caminho. A
-quem programa cabe decidir o destino, julgar o caminho e responder pelo trajeto.</p>
+<p>Vale separar três coisas que a imagem do "diga o destino" junta. O destino é o quê: aquilo que se
+quer construir, para quem, e o que conta como pronto. O caminho é o como, no planejamento: a
+abordagem para chegar lá, como obter os dados, em que etapas o problema se divide, que peças se
+juntam. O trajeto é o como na execução, enquanto ela acontece: o código escrito, os comandos
+rodados, o sistema posto no ar. O planejado e o executado nem sempre coincidem. No carro de nível
+2, o motorista diz o destino, o GPS escolhe o caminho e o sistema faz o trajeto, com o motorista
+vigiando. Com um agente, quem percorre quase todo o trajeto é ele, e muitas vezes é ele quem propõe
+o caminho. A quem programa cabe decidir o destino, julgar o caminho e responder pelo trajeto.</p>
 <p>Basta reler o post com essa lente. O pedido do Karpathy cabe numa frase: um YouTube só com vídeos
 recomendados em comentários do Hacker News. A frase é toda destino. Escolhe a fonte (o Hacker News,
 e não o Reddit ou uma lista de especialistas) e quem recomenda (pessoas, e não métricas de
@@ -120,11 +121,12 @@ iniciantes e usuários com alguma experiência.</p>
 <p>A pergunta, então, muda. "A IA programa sozinha?" interessa menos do que "quem sabe dizer para onde
 ir?". E a resposta incômoda é que o "diga o destino" favorece justamente quem já sabia dirigir: é
 quem conhece a estrada que percebe quando o caminho proposto não leva aonde se quer.</p>
-<h2>Chegar não é o mesmo que ter chegado</h2>
-<p>O carro sabe quando chegou. O GPS confere, a porta abre, você desce na calçada certa. Software pode
-chegar a um lugar que só se parece com o destino. A página abre, os vídeos tocam, e o erro fica
-guardado onde ninguém olhou: uma brecha de segurança, um caso de borda, uma conta de servidor que
-cresce sem aviso.</p>
+<h2>Chegar em algum lugar não é o mesmo que ter chegado ao destino desejado</h2>
+<p>O carro sabe quando chegou. O GPS confere, a porta abre, você desce na calçada certa. No software,
+o fim do trajeto não é a chegada. O agente avisa que terminou, a página abre, os vídeos tocam, e o
+sistema pode estar num lugar que só se parece com o destino. O erro fica guardado onde ninguém
+olhou: uma brecha de segurança, um caso de borda, uma conta de servidor que cresce sem aviso. Só
+sabe se realmente chegou aonde queria quem definiu antes o que conta como pronto, e confere.</p>
 <p>O post do HackerTube não diz se alguém revisou ou testou o que o agente fez. E, numa resposta no
 Hacker News, Karpathy explicou que não publicou o código do servidor porque era uma bagunça. É uma
 honestidade que conta a favor dele, e que mostra a distância entre o carro estacionado na porta e o
@@ -133,12 +135,13 @@ carro que você emprestaria a alguém.</p>
 não o sinalizou. Num experimento de 2023, pesquisadores de Stanford viram que pessoas com um
 assistente de IA escreveram código menos seguro do que as que trabalharam sem ele, e saíram mais
 convencidas de que o código estava seguro.</p>
-<p>Aqui, para ser justo, a analogia é dura demais com o código. No carro, retomar o controle é
-questão de segundos. Uma revisão de código não tem esse relógio, e o código tem marcha a ré:
-controle de versão, testes, revisão antes da produção. O risco não é a batida súbita. É o erro
-silencioso que atravessa a revisão porque ninguém olhou direito. O carro exige atenção contínua;
-o agente exige atenção deliberada, na hora certa. É menos dramático, e por isso mesmo mais fácil
-de pular.</p>
+<p>Aqui, para ser justo, a analogia é dura demais com o código. No carro, retomar o controle é questão
+de segundos. Uma revisão de código não tem esse relógio, e o código tem marcha a ré: controle de
+versão, testes, revisão antes da produção. O risco não é a batida súbita. É o erro silencioso que
+atravessa a revisão porque ninguém olhou direito. O carro exige atenção contínua; o agente exige
+atenção deliberada, na hora certa: ao julgar o caminho antes de começar, ao conferir se o trajeto
+seguiu o caminho e ao comparar a chegada com o destino. É menos dramático, e por isso mesmo mais
+fácil de pular.</p>
 <h2>Quem tira as mãos do volante desaprende a dirigir</h2>
 <p>Todo esse cenário me levou a outro artigo, só que bem mais antigo. Em 1983, muito antes de qualquer
 carro autônomo, a psicóloga Lisanne Bainbridge publicou "Ironies of Automation". Ela estudava
