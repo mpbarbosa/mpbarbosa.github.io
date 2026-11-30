@@ -90,7 +90,7 @@ carro da garagem.</p>
 casa. A dificuldade está no trajeto: o trânsito, o pedestre fora da faixa, a obra que não estava
 no mapa.</p>
 <p>No software, é quase o contrário. O destino não existe antes de começar a viagem. Iniciamos o
-desenvolvimento sem saber ao certo aonde estamos indo. O destino vai sendo decidido enquanto se
+desenvolvimento sem saber ao certo para onde estamos indo. O destino vai sendo decidido enquanto se
 anda, e decidir é a maior parte do trabalho.</p>
 <p>Vale separar três coisas que a imagem do "diga o destino" junta. O destino é o quê: aquilo que se
 quer construir, para quem, e o que conta como pronto. O caminho é o como, no planejamento: a
@@ -152,26 +152,26 @@ operadores de salas de controle industriais, e a observação central continua a
 automatiza um processo, o humano não sai de cena. O operador vira monitor e fica com o que sobrou,
 que costuma ser o mais difícil: vigiar um sistema que quase nunca erra e assumir o controle
 justamente quando ele erra.</p>
-<p>As duas partes são ingratas. Vale comparar a operação de uma planta com a direção autônoma e o
-desenvolvimento com IA. Vigiar (monitorar a viagem), porque ninguém sustenta a atenção por muito
-tempo diante de algo em que quase nada acontece (viagem monótona). E porque, se o sistema decide
-mais rápido e com mais critérios do que o humano, conferir cada decisão fica impossível; resta
-julgar se o resultado parece aceitável (chegamos mais ou menos aonde queríamos). É a posição de
-quem recebe do agente, em minutos, um código que levaria dias para escrever (como acordar no fim de
-uma viagem longa que você não viu). Assumir, porque a habilidade se perde com o desuso (não
-dirigimos mais e desaprendemos), e porque quem assume de repente não tem na cabeça o estado do
-sistema (trocamos quem está no volante e este não entende o trajeto realizado). Em plantas
-complexas automatizadas, os operadores chegavam até meia hora antes do turno só para sentir como a
-planta estava. Quem abre pela primeira vez o código que o agente escreveu chega sem esses minutos,
-sem a familiaridade com o sistema.</p>
-<p>Ela notou ainda uma ironia de gerações: os monitores do seu tempo viviam da habilidade que tinham
-aprendido operando à mão, e os que viessem depois não a teriam. E deixou um alívio que vale para
-o código: sem pressão de tempo, concluiu, humanos resolvem bem problemas difíceis. É a razão de
-fundo da marcha a ré de que falei antes.</p>
+<p>As duas partes são ingratas, na sala de controle, no carro e no código. <em>Vigiar</em>, porque ninguém
+sustenta a atenção por muito tempo diante de algo em que quase nada acontece, como numa viagem
+monótona. E porque, se o sistema decide mais rápido e com mais critérios do que o humano, conferir
+cada decisão fica impossível; resta julgar se o lugar aonde se chegou parece o destino. É a posição
+de quem recebe do agente, em minutos, um código que levaria dias para escrever: como acordar no fim
+de uma viagem longa que não se viu. <em>Assumir o controle</em>, porque a habilidade se perde com o
+desuso, e quem deixa de dirigir desaprende. E porque quem assume de repente não tem na cabeça o
+estado do sistema, como o motorista que pega o volante no meio da estrada sem saber por onde o
+carro passou. Os operadores chegavam até meia hora antes do turno só para sentir como a planta
+estava. Quem abre pela primeira vez o código que o agente escreveu chega sem esses minutos e sem
+essa familiaridade.</p>
+<p>Bainbridge notou ainda uma ironia de gerações: os monitores do seu tempo viviam da habilidade que
+tinham aprendido operando à mão, e os que viessem depois não a teriam. E deixou um alívio que vale
+para o código: sem pressão de tempo, concluiu, humanos resolvem bem problemas difíceis. É a razão
+de fundo da marcha a ré de que falei antes.</p>
 <p>Isso obriga a corrigir o começo de novo. Chamei de vibe coding o gesto de dizer o destino e ficar
 de monitor. Mas, quando Karpathy cunhou o termo, em 2025, a ideia era esquecer que o código existe.
 O vibe coder, então, não é o monitor de Bainbridge. É o monitor que decidiu não vigiar, o que é
-razoável no projeto de fim de semana para o qual o termo nasceu. O risco é o hábito sair dele.</p>
+razoável no projeto de fim de semana para o qual o termo nasceu. O risco é levar o hábito para
+sistemas em produção.</p>
 <p>Há sinais de que a perda de habilidade se repete no código. Em janeiro, a Anthropic publicou um
 experimento com engenheiros aprendendo uma biblioteca nova: quem usou IA foi pior num teste de
 compreensão, e a maior diferença apareceu na depuração, que é assumir o volante quando algo dá
