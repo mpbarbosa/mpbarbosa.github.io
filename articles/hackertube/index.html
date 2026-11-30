@@ -92,22 +92,34 @@ no mapa.</p>
 <p>No software, é quase o contrário. O destino não existe antes de começar a viagem. Iniciamos o
 desenvolvimento sem saber ao certo aonde estamos indo. O destino vai sendo decidido enquanto se
 anda, e decidir é a maior parte do trabalho.</p>
+<p>Vale separar três coisas que a imagem do "diga o destino" junta. O destino é o que se quer
+construir, para quem, e o que conta como pronto. O caminho é a abordagem para chegar lá: como obter
+os dados, em que etapas o problema se divide, que peças se juntam. O trajeto é percorrer esse
+caminho: escrever o código, rodar os comandos, pôr no ar. No carro de nível 2, o motorista diz o
+destino, o GPS escolhe o caminho e o sistema faz o trajeto, com o motorista vigiando. Com um
+agente, quem percorre quase todo o trajeto é ele, e muitas vezes é ele quem propõe o caminho. A
+quem programa cabe decidir o destino, julgar o caminho e responder pelo trajeto.</p>
 <p>Basta reler o post com essa lente. O pedido do Karpathy cabe numa frase: um YouTube só com vídeos
 recomendados em comentários do Hacker News. A frase é toda destino. Escolhe a fonte (o Hacker News,
 e não o Reddit ou uma lista de especialistas) e quem recomenda (pessoas, e não métricas de
-engajamento). Outras decisões não estão na frase e só aparecem no produto pronto: não há contas de
-usuário, e os dados podem ser exportados, para que outros os entreguem ao próprio agente e montem a
-sua versão. O post não diz quando nem por quem foram tomadas. O trajeto ficou quase todo com o
-agente: baixar os comentários, filtrar os que indicavam vídeos, montar o site, pôr no ar. E a
-escolha da fonte não veio do nada: intuir que os comentários do Hacker News filtrariam bem para um
-certo tipo de leitor é repertório de anos.</p>
+engajamento). Outras decisões de destino não estão na frase e só aparecem no produto pronto: não há
+contas de usuário, e os dados podem ser exportados, para que outros os entreguem ao próprio agente
+e montem a sua versão. O post não diz quando nem por quem foram tomadas. Até o caminho aparece como
+trabalho do agente: baixar todos os comentários do Hacker News e usar outro modelo para separar os
+que recomendavam vídeos. O trajeto também: montar o site, reforçar a segurança, pôr no ar. Ao
+Karpathy coube, além do destino, o que exigia as mãos dele e a responsabilidade pelo resultado.</p>
+<p>Que o destino caiba numa frase não quer dizer que tenha saído barato. A frase é curta porque o
+repertório é longo: intuir que os comentários do Hacker News filtrariam bem para um certo tipo de
+leitor é coisa de anos. E é o mesmo repertório que permite julgar o caminho que o agente propõe.</p>
 <p>Não é só impressão. Em junho, pesquisadores da Anthropic analisaram sessões do Claude Code e
-encontraram uma divisão nítida: os usuários tomavam cerca de 70% das decisões de planejamento e só
-cerca de 20% das de execução. E a taxa de sucesso praticamente dobrava entre iniciantes e usuários
-com alguma experiência.</p>
-<p>A pergunta, então, muda. "A IA programa sozinha?" interessa menos do que "quem sabe dizer para
-onde ir?". E a resposta incômoda é que o "diga o destino" favorece justamente quem já sabia
-dirigir.</p>
+separaram as decisões em dois tipos. As de planejamento (o que fazer, que abordagem seguir, o que
+conta como pronto) são, na linguagem deste texto, o destino e o caminho. As de execução (que
+arquivos mudar, que código escrever, que comandos rodar) são o trajeto. Os usuários tomavam cerca
+de 70% das primeiras e só cerca de 20% das segundas. E a taxa de sucesso praticamente dobrava entre
+iniciantes e usuários com alguma experiência.</p>
+<p>A pergunta, então, muda. "A IA programa sozinha?" interessa menos do que "quem sabe dizer para onde
+ir?". E a resposta incômoda é que o "diga o destino" favorece justamente quem já sabia dirigir: é
+quem conhece a estrada que percebe quando o caminho proposto não leva aonde se quer.</p>
 <h2>Chegar não é o mesmo que ter chegado</h2>
 <p>O carro sabe quando chegou. O GPS confere, a porta abre, você desce na calçada certa. Software pode
 chegar a um lugar que só se parece com o destino. A página abre, os vídeos tocam, e o erro fica
@@ -155,7 +167,7 @@ experimento com engenheiros aprendendo uma biblioteca nova: quem usou IA foi pio
 compreensão, e a maior diferença apareceu na depuração, que é assumir o volante quando algo dá
 errado. Mas o resultado dependia do jeito de usar. Quem fazia perguntas para entender aprendia
 quase tanto quanto quem não usava IA. Quem só delegava aprendia bem menos.</p>
-<p>A pergunta, para quem programa, é desconfortável. Se o agente travar no meio do caminho, eu ainda
+<p>A pergunta, para quem programa, é desconfortável. Se o agente travar no meio do trajeto, eu ainda
 sei dirigir este código? Saberia explicar a alguém por que o sistema faz o que faz? Num projeto de
 fim de semana, tudo bem se a resposta for não. Num sistema que outras pessoas usam, "não"
 significa que ninguém está ao volante.</p>
@@ -185,14 +197,16 @@ tempo, o interrompia com mais frequência. Soltava mais o volante e olhava mais 
 como sempre foi. É uma frase sem brilho, e talvez a mais importante de tudo o que ele publicou
 sobre o assunto. Ela não contradiz o HackerTube. Só lembra que o nome já está no letreiro do
 carro: supervisionado.</p>
-<p>E a dúvida do começo, aprofundar-se numa área ou seguir pelo caminho generalista? Bainbridge abre
+<p>E a dúvida do começo, aprofundar-se numa área ou seguir pela formação generalista? Bainbridge abre
 o próprio texto com uma ironia que responde em parte: quanto mais avançado o sistema automático,
-mais crucial pode ser a contribuição do humano. Os prompts ficam mais simples, mas dizer o destino
-e perceber que o trajeto saiu errado continuam exigindo conhecer a estrada. O conhecimento não
-precisa ser estreito. Precisa ser fundo o bastante para reconhecer o erro quando ele aparece. A
-autonomia do agente não dispensa a perícia. Muda o lugar onde ela é gasta.</p>
-<p>Programar com IA hoje não é ser levado. É dirigir de outro jeito. O trabalho saiu do volante e
-foi para dois lugares que a imagem do Tesla esconde: a escolha do destino e o olhar na estrada.</p>
+mais crucial pode ser a contribuição do humano. Os prompts ficam mais simples, mas dizer o destino,
+julgar o caminho que o agente propõe e perceber que o trajeto saiu errado continuam exigindo
+conhecer a estrada. O conhecimento não precisa ser estreito. Precisa ser fundo o bastante para
+reconhecer o erro quando ele aparece. A autonomia do agente não dispensa a perícia. Muda o lugar
+onde ela é gasta.</p>
+<p>Programar com IA hoje não é ser levado. É dirigir de outro jeito. O trabalho saiu do volante e foi
+para três lugares que a imagem do Tesla esconde: a escolha do destino, o juízo sobre o caminho e o
+olhar na estrada.</p>
 <hr />
 <p><em>Uma ressalva honesta: vários dos estudos citados aqui vêm da Anthropic, que faz o Claude Code, e o
 próprio Karpathy trabalha lá desde maio. Este texto foi escrito em parceria com o Claude. Leia os
