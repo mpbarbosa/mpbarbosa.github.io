@@ -11,7 +11,7 @@
 <main>
 <p class="voltar"><a href="../">← Rascunhos em revisão</a></p>
 <aside class="rascunho" role="note">
-<strong>Rascunho em revisão</strong> (v0.4, 29/11/2026). Este texto não está finalizado: o título é
+<strong>Rascunho em revisão</strong> (v0.4, 30/11/2026). Este texto não está finalizado: o título é
 provisório e ele ainda vai ser cortado. Leia como rascunho e mande seus comentários ao autor.
 </aside>
 <article>
@@ -41,7 +41,7 @@ ele faça tudo sozinho. Nos dois casos, sobra ao humano o papel de monitor.</p>
 frente da visão computacional do Autopilot. Passou anos tentando fazer exatamente isto: que o
 motorista dissesse para onde quer ir e o carro cuidasse do resto. Dá para ler o HackerTube como o
 dia em que o software cumpriu antes do carro a promessa de "diga o destino e solte o volante".</p>
-<p>Eu uso o mesmo ferramental todos os dias, e a analogia me parece boa. Boa demais, talvez. Porque o
+<p>Eu uso o mesmo ferramental todos os dias, e a analogia me parece boa. Boa demais, talvez (SQN). Porque o
 carro que a gente imagina quando fala em "Tesla que dirige sozinho" não é o carro que a Tesla vende
 hoje.</p>
 <h2>O carro que existe</h2>
@@ -100,6 +100,9 @@ rodados, o sistema posto no ar. O planejado e o executado nem sempre coincidem. 
 2, o motorista diz o destino, o GPS escolhe o caminho e o sistema faz o trajeto, com o motorista
 vigiando. Com um agente, quem percorre quase todo o trajeto é ele, e muitas vezes é ele quem propõe
 o caminho. A quem programa cabe decidir o destino, julgar o caminho e responder pelo trajeto.</p>
+<p>Isso já corrige a abertura. Lá, eu disse que sobra ao humano o papel de monitor. Sobra mais do que
+isso: antes de vigiar o trajeto, é preciso decidir o destino e julgar o caminho. Vigiar é só a
+última das três tarefas.</p>
 <p>Basta reler o post com essa lente. O pedido do Karpathy cabe numa frase: um YouTube só com vídeos
 recomendados em comentários do Hacker News. A frase é toda destino. Escolhe a fonte (o Hacker News,
 e não o Reddit ou uma lista de especialistas) e quem recomenda (pessoas, e não métricas de
@@ -126,7 +129,7 @@ quem conhece a estrada que percebe quando o caminho proposto não leva aonde se 
 o fim do trajeto não é a chegada. O agente avisa que terminou, a página abre, os vídeos tocam, e o
 sistema pode estar num lugar que só se parece com o destino. O erro fica guardado onde ninguém
 olhou: uma brecha de segurança, um caso de borda, uma conta de servidor que cresce sem aviso. Só
-sabe se realmente chegou aonde queria quem definiu antes o que conta como pronto, e confere.</p>
+sabe se realmente chegou aonde queria quem tem claro o que conta como pronto, e confere.</p>
 <p>O post do HackerTube não diz se alguém revisou ou testou o que o agente fez. E, numa resposta no
 Hacker News, Karpathy explicou que não publicou o código do servidor porque era uma bagunça. É uma
 honestidade que conta a favor dele, e que mostra a distância entre o carro estacionado na porta e o
@@ -139,9 +142,9 @@ convencidas de que o código estava seguro.</p>
 de segundos. Uma revisão de código não tem esse relógio, e o código tem marcha a ré: controle de
 versão, testes, revisão antes da produção. O risco não é a batida súbita. É o erro silencioso que
 atravessa a revisão porque ninguém olhou direito. O carro exige atenção contínua; o agente exige
-atenção deliberada, na hora certa: ao julgar o caminho antes de começar, ao conferir se o trajeto
-seguiu o caminho e ao comparar a chegada com o destino. É menos dramático, e por isso mesmo mais
-fácil de pular.</p>
+atenção deliberada, na hora certa: ao julgar o caminho proposto, ao conferir se o trajeto seguiu o
+caminho e ao comparar a chegada com o destino. É menos dramático, e por isso mesmo mais fácil de
+pular.</p>
 <h2>Quem tira as mãos do volante desaprende a dirigir</h2>
 <p>Todo esse cenário me levou a outro artigo, só que bem mais antigo. Em 1983, muito antes de qualquer
 carro autônomo, a psicóloga Lisanne Bainbridge publicou "Ironies of Automation". Ela estudava
@@ -161,9 +164,9 @@ minutos.</p>
 aprendido operando à mão, e os que viessem depois não a teriam. E deixou um alívio que vale para
 o código: sem pressão de tempo, concluiu, humanos resolvem bem problemas difíceis. É a razão de
 fundo da marcha a ré de que falei antes.</p>
-<p>Isso obriga a corrigir o começo. Chamei de vibe coding o gesto de dizer o destino e ficar de
-monitor. Mas, quando Karpathy cunhou o termo, em 2025, a ideia era esquecer que o código existe. O
-vibe coder, então, não é o monitor de Bainbridge. É o monitor que decidiu não vigiar, o que é
+<p>Isso obriga a corrigir o começo de novo. Chamei de vibe coding o gesto de dizer o destino e ficar
+de monitor. Mas, quando Karpathy cunhou o termo, em 2025, a ideia era esquecer que o código existe.
+O vibe coder, então, não é o monitor de Bainbridge. É o monitor que decidiu não vigiar, o que é
 razoável no projeto de fim de semana para o qual o termo nasceu. O risco é o hábito sair dele.</p>
 <p>Há sinais de que a perda de habilidade se repete no código. Em janeiro, a Anthropic publicou um
 experimento com engenheiros aprendendo uma biblioteca nova: quem usou IA foi pior num teste de
@@ -181,7 +184,8 @@ de ninguém. Se sair do ar, o prejuízo é uma noite sem bons vídeos. É um est
 tirar as mãos do volante para ver até onde o sistema vai é razoável.</p>
 <p>E o carro está melhorando rápido. Em 2025, Karpathy contou que quase desistiu de outro projeto
 pessoal na hora de colocá-lo no ar: autenticação, pagamentos, chaves, servidor. O código tinha sido
-a parte fácil. Um ano e meio depois, colocar no ar foi justamente o que ele entregou ao agente.</p>
+a parte fácil. Um ano e meio depois, a maior parte de colocar no ar foi o que ele entregou ao
+agente.</p>
 <p>Só que a melhora tem um efeito colateral conhecido. Simon Willison, um dos programadores que mais
 escrevem sobre o tema, admitiu em maio que já não revisa cada linha nem em trabalho de produção.
 Ele chamou o fenômeno pelo nome que a análise de acidentes dá a ele: normalização do desvio.
@@ -209,7 +213,7 @@ reconhecer o erro quando ele aparece. A autonomia do agente não dispensa a per�
 onde ela é gasta.</p>
 <p>Programar com IA hoje não é ser levado. É dirigir de outro jeito. O trabalho saiu do volante e foi
 para três lugares que a imagem do Tesla esconde: a escolha do destino, o juízo sobre o caminho e o
-olhar na estrada.</p>
+olhar na estrada, até a chegada.</p>
 <hr />
 <p><em>Uma ressalva honesta: vários dos estudos citados aqui vêm da Anthropic, que faz o Claude Code, e o
 próprio Karpathy trabalha lá desde maio. Este texto foi escrito em parceria com o Claude. Leia os
