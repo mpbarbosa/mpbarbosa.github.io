@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Política de Privacidade do Onde Estou</title>
+<meta name="description" content="Quais dados o app Onde Estou para Android usa, para onde vão e o que fica no aparelho.">
+<!-- Gerado a partir de docs/PRIVACY_POLICY.md do repositório ondeestou. Edite lá e gere de novo. -->
+<style>
+  :root { color-scheme: light dark; }
+  body { font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; margin: 0; }
+  main { max-width: 46rem; margin: 0 auto; padding: 2rem 1.25rem 4rem; }
+  h1 { font-size: 1.75rem; line-height: 1.25; margin-top: 0; }
+  h2 { font-size: 1.25rem; margin-top: 2.25rem; }
+  h3 { font-size: 1.05rem; margin-top: 1.75rem; }
+  table { border-collapse: collapse; width: 100%; margin: 1rem 0; font-size: 0.95rem; display: block; overflow-x: auto; }
+  th, td { border: 1px solid #8884; padding: 0.5rem 0.6rem; text-align: left; vertical-align: top; }
+  th { background: #8881; }
+  code { font-size: 0.9em; background: #8882; padding: 0.05em 0.3em; border-radius: 3px; }
+  a { color: #4f46e5; }
+  @media (prefers-color-scheme: dark) { a { color: #a5b4fc; } }
+</style>
+</head>
+<body>
+<main>
+<h1>Política de Privacidade do Onde Estou</h1>
+<p><strong>Vigente desde 14 de dezembro de 2026.</strong></p>
+<p>Este documento explica quais dados o aplicativo Onde Estou para Android usa, para onde eles vão e o que fica guardado no seu aparelho. Ele vale para o app publicado no Google Play com o identificador <code>com.mpb.ondeestou</code>.</p>
+<h2>Resumo</h2>
+<ul>
+<li>O Onde Estou usa a sua localização <strong>só enquanto o app está aberto</strong>, para mostrar e falar o endereço onde você está.</li>
+<li>Para descobrir o endereço, as suas coordenadas são enviadas a serviços públicos do <strong>OpenStreetMap</strong>. Os dados do município vêm do <strong>IBGE</strong>, que recebe apenas o código do município, nunca a sua posição.</li>
+<li><strong>O desenvolvedor não tem servidor e não recebe nenhum dado seu.</strong> Não há conta, cadastro, anúncios, analytics nem rastreamento.</li>
+<li>O histórico de lugares fica <strong>só na memória</strong> e some quando o app é fechado.</li>
+</ul>
+<h2>Quem é o responsável</h2>
+<p>O app é desenvolvido por <strong>Marcelo Pereira Barbosa</strong>, pessoa física, responsável por este aplicativo para os fins da Lei Geral de Proteção de Dados (Lei nº 13.709/2018, LGPD).</p>
+<p>Contato: <strong><a href="&#109;&#97;&#105;&#108;&#116;&#111;&#58;&#109;&#112;&#98;&#97;&#114;&#98;&#111;&#115;&#97;&#64;&#103;&#109;&#97;&#105;&#108;&#46;&#99;&#111;&#109;">&#109;&#112;&#98;&#97;&#114;&#98;&#111;&#115;&#97;&#64;&#103;&#109;&#97;&#105;&#108;&#46;&#99;&#111;&#109;</a></strong></p>
+<h2>Permissões que o app pede</h2>
+<table>
+<thead>
+<tr>
+<th>Permissão</th>
+<th>Para quê</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Localização precisa e aproximada</td>
+<td>Saber onde você está e mostrar o endereço, o mapa e os dados do município. Só é usada com o app aberto; o app não pede localização em segundo plano.</td>
+</tr>
+<tr>
+<td>Internet</td>
+<td>Consultar os serviços listados abaixo.</td>
+</tr>
+</tbody>
+</table>
+<p>Você pode negar a localização ou retirá-la a qualquer momento nas configurações do Android. Sem ela o app não consegue mostrar onde você está, mas o conversor de coordenadas continua funcionando.</p>
+<h2>Que dados saem do aparelho, e para onde</h2>
+<p>O app fala diretamente com os serviços abaixo, sem passar por nenhum servidor do desenvolvedor. Como em qualquer acesso à internet, cada serviço também vê o endereço IP da sua conexão e a identificação do app (<code>ondeestou-android</code>).</p>
+<table>
+<thead>
+<tr>
+<th>Serviço</th>
+<th>O que recebe</th>
+<th>Quando</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Nominatim</strong> (OpenStreetMap Foundation)</td>
+<td>As coordenadas da posição e o idioma (português)</td>
+<td>A cada nova posição aceita, para obter o endereço; e quando você usa o conversor de coordenadas, com as coordenadas digitadas</td>
+</tr>
+<tr>
+<td><strong>Servidor de mapas</strong> do OpenStreetMap (<code>tile.openstreetmap.org</code>)</td>
+<td>Pedidos das imagens da região mostrada no mapa, o que revela a área visualizada</td>
+<td>Sempre que um mapa aparece na tela</td>
+</tr>
+<tr>
+<td><strong>Overpass API</strong> (<code>overpass-api.de</code>)</td>
+<td>As coordenadas da posição, a categoria escolhida (restaurantes, farmácias…) e o raio de busca</td>
+<td>Só quando você toca em "Buscar" em Arredores</td>
+</tr>
+<tr>
+<td><strong>IBGE</strong> (<code>servicodados.ibge.gov.br</code>)</td>
+<td>A sigla do estado e o código do município</td>
+<td>Quando o município muda (ou para tentar de novo após uma falha), para mostrar população, área e densidade</td>
+</tr>
+<tr>
+<td><strong>GitHub Pages</strong> (<code>mpbarbosa.github.io</code>)</td>
+<td>Nada além do pedido do arquivo de configuração</td>
+<td>Uma vez a cada abertura do app, para saber quais servidores do OpenStreetMap usar</td>
+</tr>
+</tbody>
+</table>
+<p>O app não envia nome, e-mail, telefone, identificadores de publicidade nem qualquer outro dado pessoal além dos listados.</p>
+<p>Esses serviços têm as suas próprias políticas: a da <a href="https://osmfoundation.org/wiki/Privacy_Policy">OpenStreetMap Foundation</a> vale para o Nominatim e o servidor de mapas, a do Overpass API é definida pelo operador do servidor, a do IBGE, publicada em ibge.gov.br, e a do <a href="https://docs.github.com/pt/site-policy/privacy-policies/github-general-privacy-statement">GitHub</a>.</p>
+<p>O endereço de cada servidor pode mudar com o tempo, por exemplo se um operador pedir que o app use outro servidor. Se o novo serviço receber dados diferentes dos descritos aqui, esta política será atualizada antes da mudança.</p>
+<h3>Quando você abre outro app</h3>
+<p>Os botões "Google Maps" e "Street View" abrem o Google Maps (ou o navegador) com as coordenadas da posição atual. Isso só acontece quando você toca neles, e a partir daí vale a política de privacidade do Google.</p>
+<h3>Voz</h3>
+<p>Ao falar o endereço, o app usa o mecanismo de voz (texto para fala) instalado no Android e prefere vozes que funcionam sem internet. Se o aparelho só tiver vozes que exigem conexão, o texto falado, que contém o endereço, é processado pelo fornecedor do mecanismo de voz, segundo a política dele. Você pode desligar a voz na tela Início ou em Mais › Histórico.</p>
+<h2>O que fica guardado no aparelho</h2>
+<table>
+<thead>
+<tr>
+<th>Dado</th>
+<th>Onde fica</th>
+<th>Por quanto tempo</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Histórico de lugares e tempo de rastreamento</td>
+<td>Memória do app</td>
+<td>Até o app ser fechado; nada é gravado</td>
+</tr>
+<tr>
+<td>Preferência de voz (ligada ou desligada)</td>
+<td>Armazenamento privado do app</td>
+<td>Até você desinstalar o app ou limpar os dados dele</td>
+</tr>
+<tr>
+<td>Configuração dos servidores</td>
+<td>Armazenamento privado do app</td>
+<td>Até a próxima configuração baixada, ou até a desinstalação</td>
+</tr>
+<tr>
+<td>Cache de imagens do mapa</td>
+<td>Armazenamento privado do app</td>
+<td>Gerenciado pela biblioteca de mapas (MapLibre); apagado ao limpar os dados ou desinstalar</td>
+</tr>
+</tbody>
+</table>
+<p>O cache do mapa guarda imagens das regiões que você olhou. Ele <strong>nunca sai do aparelho</strong>: o backup do Android, inclusive o backup no Google Drive, copia apenas a preferência de voz.</p>
+<p>O app não registra a sua posição nem o seu endereço nos logs do sistema.</p>
+<h2>Compartilhamento e venda</h2>
+<p>O desenvolvedor não vende, aluga nem compartilha dados com ninguém, porque não os recebe. Os únicos destinatários são os serviços listados acima, e apenas para fazer funcionar o recurso que você está usando.</p>
+<h2>Base legal</h2>
+<p>O tratamento da localização se apoia no seu <strong>consentimento</strong> (LGPD, art. 7º, I), dado ao permitir o acesso à localização no Android. Você pode revogá-lo a qualquer momento retirando a permissão.</p>
+<h2>Seus direitos</h2>
+<p>A LGPD (art. 18) garante, entre outros, o direito de confirmar se há tratamento dos seus dados, acessá-los, corrigi-los, eliminá-los e revogar o consentimento.</p>
+<ul>
+<li><strong>No aparelho:</strong> você mesmo pode apagar tudo o que o app guarda, em Configurações do Android › Apps › Onde Estou › Armazenamento › Limpar dados, ou desinstalando o app.</li>
+<li><strong>No desenvolvedor:</strong> não há dados seus a consultar ou apagar, mas escreva para o contato acima com qualquer pedido ou dúvida.</li>
+<li><strong>Nos serviços de terceiros:</strong> os pedidos sobre registros mantidos por eles (como logs de acesso) devem ser feitos a cada serviço, conforme a política dele.</li>
+</ul>
+<p>Você também pode reclamar à Autoridade Nacional de Proteção de Dados (ANPD).</p>
+<h2>Segurança</h2>
+<p>Todas as conexões do app usam HTTPS. Os dados guardados no aparelho ficam no armazenamento privado do app, que outros apps não acessam.</p>
+<h2>Crianças</h2>
+<p>O Onde Estou não é dirigido a crianças menores de 13 anos e não coleta, de propósito, dados de crianças.</p>
+<h2>Mudanças nesta política</h2>
+<p>Quando o app passar a usar dados de outra forma, esta política será atualizada antes, com nova data no topo. Mudanças importantes também serão mencionadas nas notas da versão no Google Play.</p>
+</main>
+</body>
+</html>
