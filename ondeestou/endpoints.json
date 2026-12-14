@@ -1,6 +1,6 @@
 {
   "version": 1,
   "nominatimBaseUrl": "https://nominatim.openstreetmap.org",
-  "overpassApiUrl": "https://overpass-api.de/api/interpreter",
+  "overpassApiUrl": "https://overpass.private.coffee/api/interpreter",
   "tileUrl": "https://tile.openstreetmap.org/{z}/{x}/{y}.png"
 }
