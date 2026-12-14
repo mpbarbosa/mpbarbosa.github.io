@@ -24,7 +24,7 @@
 <body>
 <main>
 <h1>Política de Privacidade do Onde Estou</h1>
-<p><strong>Vigente desde 14 de dezembro de 2026.</strong></p>
+<p><strong>Vigente desde 14 de dezembro de 2026.</strong> Atualizada em 14 de dezembro de 2026: servidores da busca de lugares próximos (Overpass) e transferência internacional.</p>
 <p>Este documento explica quais dados o aplicativo Onde Estou para Android usa, para onde eles vão e o que fica guardado no seu aparelho. Ele vale para o app publicado no Google Play com o identificador <code>com.mpb.ondeestou</code>.</p>
 <h2>Resumo</h2>
 <ul>
@@ -78,7 +78,7 @@
 <td>Sempre que um mapa aparece na tela</td>
 </tr>
 <tr>
-<td><strong>Overpass API</strong> (<code>overpass-api.de</code>)</td>
+<td><strong>Overpass API</strong>, um dos servidores públicos listados abaixo</td>
 <td>As coordenadas da posição, a categoria escolhida (restaurantes, farmácias…) e o raio de busca</td>
 <td>Só quando você toca em "Buscar" em Arredores</td>
 </tr>
@@ -94,9 +94,40 @@
 </tr>
 </tbody>
 </table>
+<h3>Servidores da busca de lugares próximos</h3>
+<p>A busca de Arredores usa servidores públicos e gratuitos do Overpass API, mantidos por voluntários e organizações que não têm vínculo com o desenvolvedor. O app tenta um de cada vez, nesta ordem:</p>
+<table>
+<thead>
+<tr>
+<th>Ordem</th>
+<th>Servidor</th>
+<th>Operador</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td><code>overpass.private.coffee</code></td>
+<td>Private.coffee, associação sem fins lucrativos</td>
+</tr>
+<tr>
+<td>2</td>
+<td><code>maps.vk.com</code></td>
+<td>VK, empresa sediada na Rússia</td>
+</tr>
+<tr>
+<td>3</td>
+<td><code>ovp.dresel.systems</code></td>
+<td>dresel.systems</td>
+</tr>
+</tbody>
+</table>
+<p>Se um servidor falhar ou não responder, a mesma busca é enviada ao seguinte; por isso, numa mesma busca, mais de um deles pode receber os dados. Depois de uma falha, o app começa pelo servidor que respondeu durante até 10 minutos e então volta à ordem acima. Enquanto o primeiro funciona, os outros não recebem nada.</p>
 <p>O app não envia nome, e-mail, telefone, identificadores de publicidade nem qualquer outro dado pessoal além dos listados.</p>
-<p>Esses serviços têm as suas próprias políticas: a da <a href="https://osmfoundation.org/wiki/Privacy_Policy">OpenStreetMap Foundation</a> vale para o Nominatim e o servidor de mapas, a do Overpass API é definida pelo operador do servidor, a do IBGE, publicada em ibge.gov.br, e a do <a href="https://docs.github.com/pt/site-policy/privacy-policies/github-general-privacy-statement">GitHub</a>.</p>
+<p>Esses serviços têm as suas próprias políticas: a da <a href="https://osmfoundation.org/wiki/Privacy_Policy">OpenStreetMap Foundation</a> vale para o Nominatim e o servidor de mapas, a de cada servidor do Overpass API é definida pelo seu operador, a do IBGE, publicada em ibge.gov.br, e a do <a href="https://docs.github.com/pt/site-policy/privacy-policies/github-general-privacy-statement">GitHub</a>.</p>
 <p>O endereço de cada servidor pode mudar com o tempo, por exemplo se um operador pedir que o app use outro servidor. Se o novo serviço receber dados diferentes dos descritos aqui, esta política será atualizada antes da mudança.</p>
+<h3>Transferência internacional</h3>
+<p>Com exceção do IBGE, os servidores dos serviços acima podem ficar fora do Brasil; o da VK fica na Rússia. Ao usar o app, as coordenadas e os demais dados listados podem, portanto, ser tratados em outros países, cujas leis de proteção de dados podem ser diferentes da LGPD. A transferência acontece apenas para fazer funcionar o recurso que você está usando, e só com a localização permitida por você.</p>
 <h3>Quando você abre outro app</h3>
 <p>Os botões "Google Maps" e "Street View" abrem o Google Maps (ou o navegador) com as coordenadas da posição atual. Isso só acontece quando você toca neles, e a partir daí vale a política de privacidade do Google.</p>
 <h3>Voz</h3>
