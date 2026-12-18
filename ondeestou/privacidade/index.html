@@ -24,12 +24,12 @@
 <body>
 <main>
 <h1>Política de Privacidade do Onde Estou</h1>
-<p><strong>Vigente desde 14 de dezembro de 2026.</strong> Atualizada em 16 de dezembro de 2026: contorno no mapa do município, das regiões imediata e intermediária e do estado, com dados do IBGE, que passa a receber também os códigos dessas regiões. Em 14 de dezembro de 2026: servidores da busca de lugares próximos (Overpass) e transferência internacional.</p>
+<p><strong>Vigente desde 14 de dezembro de 2026.</strong> Atualizada em 18 de dezembro de 2026: contorno no mapa da mesorregião, da microrregião e da grande região, e destaque do distrito, do subdistrito, do bairro, da favela ou comunidade urbana e do setor censitário em que você está, com dados do IBGE (também de <code>geoservicos.ibge.gov.br</code>), que passa a receber também os códigos da mesorregião, da microrregião e da grande região e o do subdistrito (ou do distrito) em que você está; o distrito, o subdistrito, o bairro, a favela ou comunidade urbana e o setor são escolhidos no próprio aparelho. Em 16 de dezembro de 2026: contorno no mapa do município, das regiões imediata e intermediária e do estado, com dados do IBGE, que passa a receber também os códigos dessas regiões. Em 14 de dezembro de 2026: servidores da busca de lugares próximos (Overpass) e transferência internacional.</p>
 <p>Este documento explica quais dados o aplicativo Onde Estou para Android usa, para onde eles vão e o que fica guardado no seu aparelho. Ele vale para o app publicado no Google Play com o identificador <code>com.mpb.ondeestou</code>.</p>
 <h2>Resumo</h2>
 <ul>
 <li>O Onde Estou usa a sua localização <strong>só enquanto o app está aberto</strong>, para mostrar e falar o endereço onde você está.</li>
-<li>Para descobrir o endereço, as suas coordenadas são enviadas a serviços públicos do <strong>OpenStreetMap</strong>. Os dados do município vêm do <strong>IBGE</strong>, que recebe apenas os códigos do município e das suas regiões imediata e intermediária, nunca a sua posição.</li>
+<li>Para descobrir o endereço, as suas coordenadas são enviadas a serviços públicos do <strong>OpenStreetMap</strong>. Os dados do município vêm do <strong>IBGE</strong>, que recebe apenas os códigos do município, das suas regiões imediata e intermediária, da mesorregião, da microrregião e da grande região, nunca a sua posição. O distrito, o subdistrito, o bairro, a favela ou comunidade urbana e o setor censitário em que você está são escolhidos no próprio aparelho. Para baixar os setores censitários perto de você, o app envia ao IBGE o código do subdistrito (ou do distrito) em que você está: o IBGE fica sabendo em qual deles você está, mas não o ponto.</li>
 <li><strong>O desenvolvedor não tem servidor e não recebe nenhum dado seu.</strong> Não há conta, cadastro, anúncios, analytics nem rastreamento.</li>
 <li>O histórico de lugares fica <strong>só na memória</strong> e some quando o app é fechado.</li>
 </ul>
@@ -83,9 +83,9 @@
 <td>Só quando você toca em "Buscar" em Arredores</td>
 </tr>
 <tr>
-<td><strong>IBGE</strong> (<code>servicodados.ibge.gov.br</code>)</td>
-<td>A sigla do estado, o código do município e os das suas regiões imediata e intermediária</td>
-<td>Quando o município muda (ou para tentar de novo após uma falha), para mostrar população, área e densidade, e no mapa o contorno do município, das regiões imediata e intermediária e do estado</td>
+<td><strong>IBGE</strong> (<code>servicodados.ibge.gov.br</code> e <code>geoservicos.ibge.gov.br</code>)</td>
+<td>A sigla do estado, o código do município e os das suas regiões imediata e intermediária, da mesorregião, da microrregião e da grande região; e o código do subdistrito (ou do distrito) em que você está</td>
+<td>Quando o município muda (ou para tentar de novo após uma falha), para mostrar população, área e densidade, e no mapa o contorno do município, das regiões imediata e intermediária, da mesorregião, da microrregião, do estado e da grande região; e os distritos, subdistritos, bairros e favelas e comunidades urbanas do município, para destacar no mapa aqueles em que você está (a escolha é feita no aparelho); e, quando você entra em outro subdistrito ou distrito, o código dele, para baixar os seus setores censitários e destacar aquele em que você está</td>
 </tr>
 <tr>
 <td><strong>GitHub Pages</strong> (<code>mpbarbosa.github.io</code>)</td>
