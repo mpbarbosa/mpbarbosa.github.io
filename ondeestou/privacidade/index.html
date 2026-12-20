@@ -24,12 +24,13 @@
 <body>
 <main>
 <h1>Política de Privacidade do Onde Estou</h1>
-<p><strong>Vigente desde 14 de dezembro de 2026.</strong> Atualizada em 18 de dezembro de 2026: contorno no mapa da mesorregião, da microrregião e da grande região, e destaque do distrito, do subdistrito, do bairro, da favela ou comunidade urbana e do setor censitário em que você está, com dados do IBGE (também de <code>geoservicos.ibge.gov.br</code>), que passa a receber também os códigos da mesorregião, da microrregião e da grande região e o do subdistrito (ou do distrito) em que você está; o distrito, o subdistrito, o bairro, a favela ou comunidade urbana e o setor são escolhidos no próprio aparelho. Em 16 de dezembro de 2026: contorno no mapa do município, das regiões imediata e intermediária e do estado, com dados do IBGE, que passa a receber também os códigos dessas regiões. Em 14 de dezembro de 2026: servidores da busca de lugares próximos (Overpass) e transferência internacional.</p>
+<p><strong>Vigente desde 14 de dezembro de 2026.</strong> Atualizada em 19 de dezembro de 2026: alertas da Defesa Civil na tela Início, com o arquivo de alertas da Idap baixado inteiro, sem enviar a sua posição; os alertas do lugar são escolhidos no próprio aparelho. Em 18 de dezembro de 2026: contorno no mapa da mesorregião, da microrregião e da grande região, e destaque do distrito, do subdistrito, do bairro, da favela ou comunidade urbana e do setor censitário em que você está, com dados do IBGE (também de <code>geoservicos.ibge.gov.br</code>), que passa a receber também os códigos da mesorregião, da microrregião e da grande região e o do subdistrito (ou do distrito) em que você está; o distrito, o subdistrito, o bairro, a favela ou comunidade urbana e o setor são escolhidos no próprio aparelho. Em 16 de dezembro de 2026: contorno no mapa do município, das regiões imediata e intermediária e do estado, com dados do IBGE, que passa a receber também os códigos dessas regiões. Em 14 de dezembro de 2026: servidores da busca de lugares próximos (Overpass) e transferência internacional.</p>
 <p>Este documento explica quais dados o aplicativo Onde Estou para Android usa, para onde eles vão e o que fica guardado no seu aparelho. Ele vale para o app publicado no Google Play com o identificador <code>com.mpb.ondeestou</code>.</p>
 <h2>Resumo</h2>
 <ul>
 <li>O Onde Estou usa a sua localização <strong>só enquanto o app está aberto</strong>, para mostrar e falar o endereço onde você está.</li>
 <li>Para descobrir o endereço, as suas coordenadas são enviadas a serviços públicos do <strong>OpenStreetMap</strong>. Os dados do município vêm do <strong>IBGE</strong>, que recebe apenas os códigos do município, das suas regiões imediata e intermediária, da mesorregião, da microrregião e da grande região, nunca a sua posição. O distrito, o subdistrito, o bairro, a favela ou comunidade urbana e o setor censitário em que você está são escolhidos no próprio aparelho. Para baixar os setores censitários perto de você, o app envia ao IBGE o código do subdistrito (ou do distrito) em que você está: o IBGE fica sabendo em qual deles você está, mas não o ponto.</li>
+<li>Os alertas da Defesa Civil vêm da <strong>Idap</strong>, do governo federal: o app baixa o arquivo com os alertas de todo o Brasil e escolhe no próprio aparelho os que valem para onde você está. A sua posição não é enviada.</li>
 <li><strong>O desenvolvedor não tem servidor e não recebe nenhum dado seu.</strong> Não há conta, cadastro, anúncios, analytics nem rastreamento.</li>
 <li>O histórico de lugares fica <strong>só na memória</strong> e some quando o app é fechado.</li>
 </ul>
@@ -88,6 +89,11 @@
 <td>Quando o município muda (ou para tentar de novo após uma falha), para mostrar população, área e densidade, e no mapa o contorno do município, das regiões imediata e intermediária, da mesorregião, da microrregião, do estado e da grande região; e os distritos, subdistritos, bairros e favelas e comunidades urbanas do município, para destacar no mapa aqueles em que você está (a escolha é feita no aparelho); e, quando você entra em outro subdistrito ou distrito, o código dele, para baixar os seus setores censitários e destacar aquele em que você está</td>
 </tr>
 <tr>
+<td><strong>Idap</strong>, da Defesa Civil Nacional (<code>idapfile.mdr.gov.br</code>)</td>
+<td>Nada além do pedido do arquivo de alertas, que é o mesmo para todo o Brasil</td>
+<td>No máximo a cada 30 minutos, só com o app aberto na tela Início e um endereço no Brasil, para mostrar os alertas da Defesa Civil para onde você está (a escolha é feita no aparelho)</td>
+</tr>
+<tr>
 <td><strong>GitHub Pages</strong> (<code>mpbarbosa.github.io</code>)</td>
 <td>Nada além do pedido do arquivo de configuração</td>
 <td>Uma vez a cada abertura do app, para saber quais servidores do OpenStreetMap usar</td>
@@ -119,7 +125,7 @@
 </table>
 <p>Se o primeiro falhar ou não responder, a mesma busca é enviada ao segundo; por isso, numa mesma busca, os dois podem receber os dados. Depois de uma falha, o app começa pelo servidor que respondeu durante até 10 minutos e então volta à ordem acima. Enquanto o primeiro funciona, o segundo não recebe nada.</p>
 <p>O app não envia nome, e-mail, telefone, identificadores de publicidade nem qualquer outro dado pessoal além dos listados.</p>
-<p>Esses serviços têm as suas próprias políticas: a da <a href="https://osmfoundation.org/wiki/Privacy_Policy">OpenStreetMap Foundation</a> vale para o Nominatim e o servidor de mapas, a de cada servidor do Overpass API é definida pelo seu operador, a do IBGE, publicada em ibge.gov.br, e a do <a href="https://docs.github.com/pt/site-policy/privacy-policies/github-general-privacy-statement">GitHub</a>.</p>
+<p>Esses serviços têm as suas próprias políticas: a da <a href="https://osmfoundation.org/wiki/Privacy_Policy">OpenStreetMap Foundation</a> vale para o Nominatim e o servidor de mapas, a de cada servidor do Overpass API é definida pelo seu operador, a do IBGE, publicada em ibge.gov.br, a da Idap, mantida pelo Ministério da Integração e do Desenvolvimento Regional, e a do <a href="https://docs.github.com/pt/site-policy/privacy-policies/github-general-privacy-statement">GitHub</a>.</p>
 <p>O endereço de cada servidor pode mudar com o tempo, por exemplo se um operador pedir que o app use outro servidor. Se o novo serviço receber dados diferentes dos descritos aqui, esta política será atualizada antes da mudança.</p>
 <h3>Transferência internacional</h3>
 <p>Com exceção do IBGE, os servidores dos serviços acima podem ficar fora do Brasil. Ao usar o app, as coordenadas e os demais dados listados podem, portanto, ser tratados em outros países, cujas leis de proteção de dados podem ser diferentes da LGPD. A transferência acontece apenas para fazer funcionar o recurso que você está usando, e só com a localização permitida por você.</p>
