@@ -11,7 +11,7 @@
 <main>
 <p class="voltar"><a href="../">← Rascunhos em revisão</a></p>
 <aside class="rascunho" role="note">
-<strong>Rascunho em revisão</strong> (v0.4, 24/12/2026). Este texto não está finalizado: o título é
+<strong>Rascunho em revisão</strong> (v0.4, 25/12/2026). Este texto não está finalizado: o título é
 provisório e ele ainda vai ser cortado. Leia como rascunho e mande seus comentários ao autor.
 </aside>
 <article>
@@ -24,7 +24,7 @@ de outro, agentes autônomos, que fazem mais com menos instrução.</p>
 aprofundar nela, para escrever prompts mais especializados? Ou seguir a tendência, com uma formação
 mais generalista, e deixar ao agente as tarefas que ele já consegue assumir?</p>
 <p>Foi durante essa reflexão que, no fim de outubro de 2026, encontrei um post curto de Andrej Karpathy
-(ex-diretor de IA da Tesla, cofundador da OpenAI e, desde maio de 2026, pesquisador da Anthropic)
+(ex-diretor de IA da Tesla, cofundador da OpenAI e, desde maio, pesquisador da Anthropic)
 sobre um insight seu numa manhã de sábado. Na noite anterior, ele tinha aberto o YouTube e
 encontrado o de sempre: miniaturas exageradas, recomendações repetidas, um feed que talvez sirva ao
 usuário médio mas não servia a ele. Então pediu a um agente de IA uma alternativa: um site só com
@@ -40,19 +40,20 @@ Nos dois casos, sobra ao humano o papel de monitor.</p>
 da visão computacional do Autopilot. Passou anos trabalhando para que bastasse dizer para onde ir e
 o carro cuidasse do resto. Dá para ler o HackerTube como o dia em que o software cumpriu a promessa
 que o carro da garagem ainda não cumpriu: "diga o destino e solte o volante".</p>
-<p>Eu uso o mesmo ferramental todos os dias, e a analogia me parece boa. Boa demais, talvez (SQN).
-Porque o carro que a gente imagina quando fala em "Tesla que dirige sozinho" não é o carro que a
-Tesla vende hoje.</p>
+<p>Eu uso o mesmo ferramental todos os dias, e a analogia me parecia boa. Será que eu tinha encontrado
+a resposta para a minha dúvida? Perfeita demais, talvez (SQN). Porque o carro que a gente imagina
+quando fala em "Tesla que dirige sozinho" não é o carro que a Tesla vende hoje.</p>
 <h2>O carro que existe</h2>
 <p>A imagem da analogia começou errada. Então vamos descobrir qual Tesla anda pelas ruas do mundo real
 antes de seguir com a comparação. Não é um carro que dirige sozinho. É um sistema de assistência ao
 motorista: mantém o carro na faixa, ajusta a velocidade, muda de faixa e, na versão mais completa,
 segue a rota até o destino. Mas o motorista precisa estar atento e pronto para assumir o controle a
 qualquer momento (papel de monitor, não mais de piloto o tempo todo).</p>
-<p>Essa versão mais completa se chama <em>Full Self-Driving (Supervised)</em>. E o parêntese tem história. A
-Tesla mudou o nome depois que o departamento de trânsito da Califórnia a acusou de propaganda
-enganosa. Em dezembro de 2025, o órgão concluiu que o nome "Autopilot" enganava o consumidor; em
-fevereiro de 2026, a Tesla já tinha abandonado o termo no estado.</p>
+<p>Essa versão mais completa se chama <em>Full Self-Driving (Supervised)</em>. E o parêntese tem história. O
+nome era <em>Full Self-Driving Capability</em>, e a Tesla o mudou depois que o departamento de trânsito da
+Califórnia a acusou de propaganda enganosa. Em dezembro de 2025, o órgão concluiu que "Autopilot" e
+o nome antigo do FSD enganavam o consumidor; em fevereiro de 2026, a Tesla já tinha abandonado o
+"Autopilot" na publicidade no estado.</p>
 <p>A escala da SAE, a referência do setor, ajuda a medir a distância entre a imagem e o produto. Ela
 tem seis níveis:</p>
 <ul>
@@ -72,7 +73,7 @@ tem seis níveis:</p>
 <p>Os níveis não são uma nota de qualidade. Descrevem o que o fabricante projetou e, sobretudo, quem
 vigia a estrada em cada caso.</p>
 <p>O carro em que você só diz o destino também existe, mas é outro produto. Robotáxis da Waymo e, desde
-janeiro de 2026, da própria Tesla circulam sem motorista em áreas delimitadas de algumas cidades.</p>
+2026, alguns da própria Tesla circulam sem motorista em áreas delimitadas de algumas cidades.</p>
 <p>Não sou o primeiro a comparar agentes de código com carros autônomos; já há quem tenha copiado a
 escala da SAE para a programação. O que me interessa na comparação é outra coisa. A diferença
 decisiva entre o carro supervisionado e o robotáxi não é só técnica, é de responsabilidade. No
@@ -113,10 +114,11 @@ monte a própria versão. O post não diz quando nem por quem foram tomadas.</p>
 e usar outro modelo para separar os que recomendavam vídeos. O trajeto também: montar o site,
 reforçar a segurança, pôr no ar. Ao Karpathy coube, além do destino que está na frase, o que exigia
 as mãos dele e a responsabilidade pelo resultado.</p>
-<p>Que o destino caiba numa frase não quer dizer que tenha saído barato. A frase supõe repertório: foi
-o Karpathy, e não o agente, quem apostou que os comentários do Hacker News filtrariam bem para um
-certo tipo de leitor. E julgar o caminho que o agente propõe pede um repertório a mais, o de quem já
-construiu coisas parecidas.</p>
+<p>O HackerTube parece desmentir que decidir seja a maior parte do trabalho: o destino coube numa
+frase. Mas isso não quer dizer que tenha saído barato. A frase supõe repertório: foi o Karpathy, e
+não o agente, quem apostou que os comentários do Hacker News filtrariam bem para um certo tipo de
+leitor. E julgar o caminho que o agente propõe pede um repertório a mais, o de quem já construiu
+coisas parecidas.</p>
 <p>Em junho de 2026, pesquisadores da Anthropic analisaram sessões do Claude Code e separaram as
 decisões em dois tipos. As de planejamento (o que fazer, que abordagem seguir, o que conta como
 pronto) são, na linguagem deste texto, o destino e o caminho. As de execução (que arquivos mudar,
@@ -209,9 +211,10 @@ realmente faz. E parece ser assim que os experientes já trabalham. Num levantam
 fevereiro de 2026, quem acumulava mais sessões deixava mais vezes o agente agir sem pedir aprovação
 e, ao mesmo tempo, o interrompia com mais frequência. Soltava mais o volante e olhava mais a
 estrada.</p>
-<p>Em abril, o próprio Karpathy escreveu que quem programa continua responsável pelo seu software, como
-sempre foi. É uma frase sem brilho, e talvez a mais importante que ele publicou sobre o assunto. Ela
-não contradiz o HackerTube. Só lembra que o nome já está no letreiro do carro: supervisionado.</p>
+<p>Em abril de 2026, o próprio Karpathy escreveu que quem programa continua responsável pelo seu
+software, como sempre foi. É uma frase sem brilho, e talvez a mais importante que ele publicou sobre
+o assunto. Ela não contradiz o HackerTube. Só lembra que o nome já está no letreiro do carro:
+supervisionado.</p>
 <p>E a dúvida do começo, aprofundar-se numa área ou seguir pela formação generalista? Bainbridge abre o
 próprio texto com uma ironia que responde em parte: quanto mais avançado o sistema automático, mais
 crucial pode ser a contribuição do humano. Os prompts ficam mais simples, mas dizer o destino,
