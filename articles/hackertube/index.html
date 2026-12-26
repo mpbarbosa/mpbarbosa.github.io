@@ -41,15 +41,15 @@ da visão computacional do Autopilot. Passou anos trabalhando para que bastasse 
 o carro cuidasse do resto. Dá para ler o HackerTube como o dia em que o software cumpriu a promessa
 que o carro da garagem ainda não cumpriu: "diga o destino e solte o volante".</p>
 <p>Eu uso o mesmo ferramental todos os dias, e a analogia me parecia boa. Será que eu tinha encontrado
-a resposta para a minha dúvida? Perfeita demais, talvez (SQN). Porque o carro que a gente imagina
+a resposta para a minha dúvida? Perfeita demais (SQN). Porque o carro que a gente imagina
 quando fala em "Tesla que dirige sozinho" não é o carro que a Tesla vende realmente hoje.</p>
-<h2>O carro que existe</h2>
+<h2>O carro que de fato existe</h2>
 <p>A imagem da analogia começou errada. Então vamos descobrir qual Tesla anda pelas ruas do mundo real
 antes de seguir com a comparação. Não é um carro que dirige sozinho. É um sistema de assistência ao
 motorista: mantém o carro na faixa, ajusta a velocidade, muda de faixa e, na versão mais completa,
 segue a rota até o destino. Mas o motorista precisa estar atento e pronto para assumir o controle a
 qualquer momento (papel de monitor, não mais de piloto o tempo todo).</p>
-<p>Essa versão mais completa se chama <em>Full Self-Driving (Supervised)</em>. E o parêntese tem história. O
+<p>Essa versão mais completa se chama <em>Full Self-Driving (Supervised)</em>. O que está entre parênteses tem uma razão. O
 nome era <em>Full Self-Driving Capability</em>, e a Tesla o mudou depois que o departamento de trânsito da
 Califórnia a acusou de propaganda enganosa. Em dezembro de 2025, o órgão concluiu que "Autopilot" e
 o nome antigo do FSD enganavam o consumidor; em fevereiro de 2026, a Tesla já tinha abandonado o
@@ -91,7 +91,7 @@ carro da garagem.</p>
 casa. A dificuldade está no trajeto: o trânsito, o pedestre fora da faixa, a obra que não estava
 no mapa.</p>
 <p>No software, é quase o contrário. O destino não existe claramente antes de começar a viagem.
-Iniciamos o desenvolvimento sem saber ao certo para onde estamos indo. O destino vai sendo decidido
+Iniciamos o desenvolvimento sem saber ao certo para onde estamos indo. O destino vai sendo decidido e ajustado
 enquanto se anda, e decidir é a maior parte do trabalho.</p>
 <p>Vale separar três coisas que a imagem do "diga o destino" junta. O destino é o quê: aquilo que se
 quer construir, para quem, e o que conta como pronto. O caminho é o como, no planejamento: a
@@ -102,8 +102,8 @@ rodados, o sistema posto no ar. O planejado e o executado nem sempre coincidem. 
 vigiando. Com um agente, quem percorre quase todo o trajeto é ele, e muitas vezes é ele quem propõe
 o caminho. A quem programa cabe decidir o destino, julgar o caminho e responder pelo trajeto.</p>
 <p>Isso já corrige a abertura. Lá, eu disse que sobra ao humano o papel de monitor. Sobra mais do que
-isso: antes de vigiar o trajeto, é preciso decidir o destino e julgar o caminho. Vigiar é só a
-última das três tarefas.</p>
+isso: além de vigiar o trajeto, é preciso decidir o destino e julgar o caminho. Vigiar é só uma das
+três tarefas.</p>
 <p>Basta reler o post com essa divisão. O pedido do Karpathy cabe numa frase: um YouTube só com vídeos
 recomendados em comentários do Hacker News. A frase é toda destino. Escolhe a fonte (o Hacker News,
 e não o Reddit ou uma lista de especialistas) e quem recomenda (pessoas, e não métricas de
@@ -114,11 +114,18 @@ monte a própria versão. O post não diz quando nem por quem foram tomadas.</p>
 e usar outro modelo para separar os que recomendavam vídeos. O trajeto também: montar o site,
 reforçar a segurança, pôr no ar. Ao Karpathy coube, além do destino que está na frase, o que exigia
 as mãos dele e a responsabilidade pelo resultado.</p>
+<p>Só que caminho e destino não se separam tão bem assim. No carro, trocar de rota não muda o endereço.
+No software, às vezes muda. Usar um modelo para separar os comentários parece uma decisão de
+caminho, mas ela traz outra embutida: o que conta como recomendação? Um elogio de passagem? Um link
+sem explicação? Cada resposta dá um site diferente. Quando a escolha do caminho muda o que se está
+construindo, ela também é uma escolha de destino. Isso não é defeito: muitas vezes é andando que se
+descobre aonde vale a pena ir. O problema é aprovar o caminho sem notar, e mudar de destino sem ter
+decidido.</p>
 <p>O HackerTube parece desmentir que decidir seja a maior parte do trabalho: o destino coube numa
-frase. Mas isso não quer dizer que tenha saído barato. A frase supõe repertório: foi o Karpathy, e
-não o agente, quem apostou que os comentários do Hacker News filtrariam bem para um certo tipo de
-leitor. E julgar o caminho que o agente propõe pede um repertório a mais, o de quem já construiu
-coisas parecidas.</p>
+frase. Mas não coube inteiro: parte dele ficou em escolhas que a frase não mostra. E o que coube não
+saiu barato, porque a frase supõe repertório: foi o Karpathy, e não o agente, quem apostou que os
+comentários do Hacker News filtrariam bem para um certo tipo de leitor. E julgar o caminho que o
+agente propõe pede um repertório a mais, o de quem já construiu coisas parecidas.</p>
 <p>Em junho de 2026, pesquisadores da Anthropic analisaram sessões do Claude Code e separaram as
 decisões em dois tipos. As de planejamento (o que fazer, que abordagem seguir, o que conta como
 pronto) são, na linguagem deste texto, o destino e o caminho. As de execução (que arquivos mudar,
@@ -127,7 +134,8 @@ primeiras e só cerca de 20% das segundas. E a taxa de sucesso praticamente dobr
 e usuários com alguma experiência.</p>
 <p>A pergunta, então, muda. "A IA programa sozinha?" interessa menos do que "quem sabe dizer para onde
 ir?". E a resposta incômoda é que o "diga o destino" favorece justamente quem já sabia dirigir: é
-quem conhece a estrada que percebe quando o caminho proposto não leva aonde se quer.</p>
+quem conhece a estrada que percebe quando o caminho proposto não leva aonde se quer, ou quando muda,
+sem avisar, o próprio destino.</p>
 <h2>Chegar em algum lugar não é o mesmo que ter chegado ao destino desejado</h2>
 <p>O carro sabe quando chegou. O GPS confere, a porta abre, você desce na calçada certa. No software,
 o fim do trajeto não é a chegada. O agente avisa que terminou, a página abre, os vídeos tocam, e o
@@ -147,9 +155,9 @@ estava seguro.</p>
 de segundos. Uma revisão de código não tem esse relógio, e o código tem marcha a ré: controle de
 versão, testes, revisão antes da produção. O risco está menos na batida súbita do que no erro
 silencioso, que atravessa a revisão porque ninguém olhou direito. O carro exige atenção contínua; o
-agente exige atenção deliberada, na hora certa: ao julgar o caminho proposto, ao conferir se o
-trajeto seguiu o caminho e ao comparar a chegada com o destino. É menos dramático, e por isso mesmo
-mais fácil de pular.</p>
+agente exige atenção deliberada, na hora certa: ao julgar se o caminho proposto leva ao destino ou o
+troca por outro, ao conferir se o trajeto seguiu o caminho e ao comparar a chegada com o destino. É
+menos dramático, e por isso mesmo mais fácil de pular.</p>
 <h2>Quem tira as mãos do volante desaprende a dirigir</h2>
 <p>Todo esse cenário me levou a outro artigo, só que bem mais antigo. Em 1983, muito antes de haver
 carros autônomos nas ruas, a psicóloga Lisanne Bainbridge publicou "Ironies of Automation". Ela
@@ -190,8 +198,9 @@ significa que ninguém está ao volante.</p>
 <h2>Estacionamento vazio, estrada à noite</h2>
 <p>Nada disso torna o caso do Karpathy menos verdadeiro. O HackerTube é um projeto pessoal, feito numa
 manhã de sábado para resolver um incômodo de sexta à noite. Não tem contas de usuário nem cobra de
-ninguém. Se sair do ar, o prejuízo é uma noite sem bons vídeos. É um estacionamento vazio, e ali
-tirar as mãos do volante para ver até onde o sistema vai é razoável.</p>
+ninguém. Se sair do ar, ou se o agente tiver decidido sozinho o que conta como recomendação, o
+prejuízo é uma noite sem bons vídeos. É um estacionamento vazio, e ali tirar as mãos do volante para
+ver até onde o sistema vai é razoável.</p>
 <p>E os agentes estão melhorando rápido. Em 2025, Karpathy contou que pensou em desistir de outro
 projeto pessoal na hora de colocá-lo no ar: autenticação, pagamentos, chaves, hospedagem. O código
 tinha sido a parte fácil. A comparação não é perfeita, porque o HackerTube não tem login. Ainda
@@ -223,8 +232,8 @@ conhecer a estrada. O conhecimento não precisa ser estreito, mas precisa ser fu
 reconhecer o erro quando ele aparece. A autonomia do agente não dispensa a perícia; muda o lugar
 onde ela é gasta.</p>
 <p>Programar com IA hoje não é ser levado. É dirigir de outro jeito. O trabalho saiu do volante e foi
-para três lugares que a imagem do Tesla esconde: a escolha do destino, o juízo sobre o caminho e o
-olhar na estrada, até a chegada.</p>
+para três lugares que a imagem do Tesla esconde: a escolha do destino (que não termina na partida),
+o juízo sobre o caminho e o olhar na estrada, até a chegada.</p>
 <hr />
 <p><em>Uma ressalva: três dos estudos citados aqui vêm da Anthropic, que faz o Claude Code, e o próprio
 Karpathy trabalha lá desde maio de 2026. Este texto foi escrito em parceria com o Claude. Leia os
