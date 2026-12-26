@@ -107,9 +107,10 @@ três tarefas.</p>
 <p>Basta reler o post com essa divisão. O pedido do Karpathy cabe numa frase: um YouTube só com vídeos
 recomendados em comentários do Hacker News. A frase é toda destino. Escolhe a fonte (o Hacker News,
 e não o Reddit ou uma lista de especialistas) e quem recomenda (pessoas, e não métricas de
-engajamento). Outras decisões de destino não estão na frase e só aparecem no produto pronto: não há
-contas de usuário, e os dados podem ser exportados, para que cada um os entregue ao seu agente e
-monte a própria versão. O post não diz quando nem por quem foram tomadas.</p>
+engajamento). Mas isso delimita uma região, não marca um ponto: muitos sites diferentes caberiam
+nela. Outras decisões de destino não estão na frase e só aparecem no produto pronto: não há contas
+de usuário, e os dados podem ser exportados, para que cada um os entregue ao seu agente e monte a
+própria versão. O post não diz quando nem por quem foram tomadas.</p>
 <p>Até o caminho aparece, no post, como trabalho do agente: baixar todos os comentários do Hacker News
 e usar outro modelo para separar os que recomendavam vídeos. O trajeto também: montar o site,
 reforçar a segurança, pôr no ar. Ao Karpathy coube, além do destino que está na frase, o que exigia
@@ -117,15 +118,15 @@ as mãos dele e a responsabilidade pelo resultado.</p>
 <p>Só que caminho e destino não se separam tão bem assim. No carro, trocar de rota não muda o endereço.
 No software, às vezes muda. Usar um modelo para separar os comentários parece uma decisão de
 caminho, mas ela traz outra embutida: o que conta como recomendação? Um elogio de passagem? Um link
-sem explicação? Cada resposta dá um site diferente. Quando a escolha do caminho muda o que se está
-construindo, ela também é uma escolha de destino. Isso não é defeito: muitas vezes é andando que se
-descobre aonde vale a pena ir. O problema é aprovar o caminho sem notar, e mudar de destino sem ter
-decidido.</p>
+sem explicação? Cada resposta dá um site diferente, e todos cabem no pedido. Quem escolhe o caminho
+acaba escolhendo também o ponto de chegada. Isso não é defeito: muitas vezes é andando que se
+descobre aonde vale a pena ir. O problema é não notar a escolha, e chegar a um ponto que ninguém
+decidiu, ou até fora da região.</p>
 <p>O HackerTube parece desmentir que decidir seja a maior parte do trabalho: o destino coube numa
-frase. Mas não coube inteiro: parte dele ficou em escolhas que a frase não mostra. E o que coube não
-saiu barato, porque a frase supõe repertório: foi o Karpathy, e não o agente, quem apostou que os
-comentários do Hacker News filtrariam bem para um certo tipo de leitor. E julgar o caminho que o
-agente propõe pede um repertório a mais, o de quem já construiu coisas parecidas.</p>
+frase. Mas o que coube foi a região; o ponto exato ficou em escolhas que a frase não mostra. E o que
+coube não saiu barato, porque a frase supõe repertório: foi o Karpathy, e não o agente, quem apostou
+que os comentários do Hacker News filtrariam bem para um certo tipo de leitor. E julgar o caminho
+que o agente propõe pede um repertório a mais, o de quem já construiu coisas parecidas.</p>
 <p>Em junho de 2026, pesquisadores da Anthropic analisaram sessões do Claude Code e separaram as
 decisões em dois tipos. As de planejamento (o que fazer, que abordagem seguir, o que conta como
 pronto) são, na linguagem deste texto, o destino e o caminho. As de execução (que arquivos mudar,
