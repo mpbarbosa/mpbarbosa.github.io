@@ -168,42 +168,48 @@ hora certa: ao julgar se o caminho proposto leva ao destino ou o troca por outro
 trajeto seguiu o caminho e ao comparar a chegada com o destino. É menos dramático, e por isso mesmo
 mais fácil de pular.</p>
 <h2>Quem tira as mãos do volante desaprende a dirigir</h2>
-<p>Todo esse cenário me levou a outro artigo, só que bem mais antigo. Em 1983, muito antes de haver
+<p>Todo esse cenário me levou a outro texto, só que bem mais antigo. Em 1983, muito antes de haver
 carros autônomos nas ruas, a psicóloga Lisanne Bainbridge publicou "Ironies of Automation". Ela
-estudava operadores de salas de controle industriais, e a observação central continua atual: quando
-se automatiza um processo, o humano não sai de cena. O operador vira monitor e fica com o que
-sobrou, que costuma ser o mais difícil: vigiar um sistema que quase nunca erra e assumir o controle
-justamente quando ele erra.</p>
-<p>As duas partes são ingratas, na sala de controle, no carro e no código. <em>Vigiar</em>, porque ninguém
-sustenta a atenção por muito tempo diante de algo em que quase nada acontece, como numa viagem
-monótona. E porque, se o sistema decide mais rápido e com mais critérios do que o humano, conferir
-cada decisão fica impossível; resta julgar se o lugar aonde se chegou parece o destino. É a posição
-de quem recebe do agente, em minutos, um código que levaria dias para escrever: como acordar no fim
-de uma viagem longa que não se viu.</p>
-<p><em>Assumir o controle</em> também é ingrato, porque a habilidade se perde com o desuso, e quem deixa de
-dirigir desaprende. E porque quem assume de repente não tem na cabeça o estado do sistema, como o
-motorista que pega o volante no meio da estrada sem saber por onde o carro passou. Os operadores
-chegavam até meia hora antes do turno só para sentir como a planta estava. Quem abre pela primeira
-vez o código que o agente escreveu chega sem esses minutos e sem essa familiaridade.</p>
-<p>Bainbridge notou ainda uma ironia de gerações: os monitores do seu tempo viviam da habilidade que
-tinham aprendido operando à mão, e os que viessem depois não a teriam. E deixou um alívio que parece
-valer para o código: sem pressão de tempo, concluiu, humanos podem ser ótimos em resolver problemas.
-É por isso que a marcha a ré de que falei antes importa: ela dá tempo.</p>
-<p>Bainbridge me obriga a corrigir a abertura mais uma vez. Chamei de vibe coding o gesto de dizer o
-destino e ficar de monitor. Mas, quando Karpathy cunhou o termo, em 2025, a ideia era esquecer que o
-código existe. O vibe coder, então, não é o monitor de Bainbridge. É o monitor que decidiu não
-vigiar, o que é razoável no projeto de fim de semana para o qual o termo nasceu. O risco é levar o
-hábito para sistemas em produção.</p>
-<p>No código, há sinais de um problema vizinho: a habilidade que nem chega a se formar. Em janeiro de
-2026, a Anthropic publicou um experimento com engenheiros aprendendo uma biblioteca nova: quem usou
-IA foi pior num teste de compreensão, e a maior diferença apareceu na depuração, que é assumir o
-volante quando algo dá errado. Mas o resultado variava com o jeito de usar: quem fazia perguntas
-para entender foi quase tão bem quanto quem não usou IA, e quem só delegou foi bem pior. São grupos
-de poucas pessoas, e o próprio estudo avisa que não prova causa.</p>
-<p>A pergunta, para quem programa, é desconfortável. Se o agente travar no meio do trajeto, eu ainda
-sei dirigir este código? Saberia explicar a alguém por que o sistema faz o que faz? Num projeto de
-fim de semana, tudo bem se a resposta for não. Num sistema que outras pessoas usam, "não"
-significa que ninguém está ao volante.</p>
+estudava operadores de salas de controle industriais, e uma das ironias do título continua atual:
+quem automatiza quer tirar de cena o humano, porque ele falha, mas deixa com ele justamente o que
+não soube automatizar. O operador vira monitor, num trabalho de duas partes: vigiar um sistema que
+quase nunca erra e assumir o controle quando ele erra.</p>
+<p>As duas partes são ingratas. <em>Vigiar</em>, porque ninguém sustenta a atenção por muito tempo diante de
+algo em que quase nada acontece, como numa viagem monótona. E porque, se o sistema decide mais
+rápido e com mais critérios do que o humano, conferir cada decisão em tempo real fica impossível;
+resta julgar se o lugar aonde se chegou parece o destino. No código, pesa mais o segundo motivo. Dá
+para conferir depois, sem pressa, mas o agente entrega em minutos o que levaria dias para escrever,
+e ler tudo devolveria boa parte do tempo poupado. Quem só olha o resultado é como quem acorda no fim
+de uma viagem longa que não viu.</p>
+<p><em>Assumir o controle</em> também é ingrato, porque a habilidade se perde com o desuso e faz falta justo
+quando algo já deu errado. E porque quem assume de repente não tem na cabeça o estado do sistema,
+como o motorista que pega o volante em movimento sem saber o que há em volta. Mesmo os operadores
+que controlavam o processo à mão podiam chegar até meia hora antes do turno, só para sentir como ele
+andava. Quem abre pela primeira vez o código que o agente escreveu tem esses minutos, mas precisa
+decidir gastá-los: a familiaridade que viria de escrever não veio.</p>
+<p>Esse retrato do monitor me obriga a corrigir a abertura mais uma vez. Chamei de vibe coding o gesto
+de dizer o destino e ficar de monitor. Mas, quando Karpathy cunhou a expressão, em 2025, a ideia era
+esquecer que o código existe; foi também a que ele usou para a bagunça do HackerTube. O vibe coder,
+então, não é o monitor de Bainbridge: é o monitor que decidiu não vigiar. Isso é razoável nos
+projetos descartáveis de fim de semana, o exemplo que ele deu na época. O risco é levar o hábito
+para sistemas de que outras pessoas dependem.</p>
+<p>Bainbridge deixou também um alívio, quase de passagem: sem pressão de tempo, humanos podem ser
+ótimos em resolver problemas. Parece valer para o código, e é por isso que a marcha a ré de que
+falei antes importa: ela dá tempo. Mas o alívio supõe alguém que saiba resolver, e em outro trecho
+ela registra uma preocupação: os monitores da época viviam da habilidade que tinham aprendido
+operando à mão; das gerações seguintes, não se podia esperar o mesmo.</p>
+<p>No código, já há sinais disso: a habilidade que nem chega a se formar. Em janeiro de 2026, a
+Anthropic publicou um experimento com 52 engenheiros, a maioria em início de carreira, aprendendo
+uma biblioteca nova. Os sorteados para usar IA foram pior num teste logo depois: 50% em média,
+contra 67%. A maior diferença apareceu na depuração, que é assumir o volante quando algo dá errado.
+Mas o resultado variava com o jeito de usar: quem fazia perguntas para entender foi quase tão bem
+quanto quem não usou IA, e quem só delegou foi bem pior. Essa segunda comparação envolve grupos de
+poucas pessoas e não prova causa. E a IA ali era um assistente ao lado do editor; com agentes, os
+autores esperam um efeito maior.</p>
+<p>As perguntas, para quem programa, são desconfortáveis. Se o agente errar sem avisar, eu percebo? Se
+ele travar no meio do trajeto, eu ainda sei dirigir este código? Num projeto descartável, tudo bem
+se a resposta for não. Num sistema de que outras pessoas dependem, "não" significa que ninguém está
+ao volante.</p>
 <h2>Estacionamento vazio, estrada à noite</h2>
 <p>Nada disso torna o caso do Karpathy menos verdadeiro. O HackerTube é um projeto pessoal, feito numa
 manhã de sábado para resolver um incômodo de sexta à noite. Não tem contas de usuário nem cobra de
