@@ -212,22 +212,29 @@ se a resposta for não. Num sistema de que outras pessoas dependem, "não" signi
 ao volante.</p>
 <h2>Estacionamento vazio, estrada à noite</h2>
 <p>Nada disso torna o caso do Karpathy menos verdadeiro. O HackerTube é um projeto pessoal, feito numa
-manhã de sábado para resolver um incômodo de sexta à noite. Não tem contas de usuário nem cobra de
+manhã de sábado. É público, mas ninguém depende dele: não tem contas de usuário nem cobra de
 ninguém. Se sair do ar, ou se o agente tiver decidido sozinho o que conta como recomendação, o
-prejuízo é uma noite sem bons vídeos. É um estacionamento vazio, e ali tirar as mãos do volante para
-ver até onde o sistema vai é razoável.</p>
-<p>E os agentes estão melhorando rápido. Em 2025, Karpathy contou que pensou em desistir de outro
-projeto pessoal na hora de colocá-lo no ar: autenticação, pagamentos, chaves, hospedagem. O código
-tinha sido a parte fácil. A comparação não é perfeita, porque o HackerTube não tem login. Ainda
-assim, um ano e meio depois, ele entregou ao agente quase todo o trabalho de colocar o site no ar.</p>
+prejuízo é uma noite sem bons vídeos. Se houver uma brecha ou uma conta de servidor que ninguém viu,
+quem paga primeiro é ele. É um estacionamento vazio, e ali tirar as mãos do volante para ver até
+onde o sistema vai é razoável.</p>
+<p>E os agentes estão melhorando rápido. Em 2025, Karpathy contou como fez outro projeto, um aplicativo
+pago que ilustra cardápios. O código tinha sido a parte fácil; penoso foi colocá-lo no ar, com
+autenticação, pagamentos, chaves e hospedagem. No meio da autenticação, pensou em desistir. A
+comparação não é perfeita, porque o HackerTube não tem login nem pagamentos. Ainda assim, um ano e
+meio depois, ele entregou ao agente quase todo o trabalho de colocar o site no ar.</p>
 <p>Só que a melhora tem um efeito colateral conhecido. Simon Willison, um dos programadores que mais
-escrevem sobre o tema, admitiu em maio de 2026 que já não revisa cada linha nem em trabalho de
-produção. Ele chamou o fenômeno pelo nome que a análise de acidentes dá a ele: normalização do
-desvio. Cada viagem que dá certo aumenta a confiança, até a viagem que não dá.</p>
+escrevem sobre o tema, admitiu em maio de 2026 que já não revisa cada linha, nem em trabalho de
+produção. Não decidiu parar de vigiar, como o vibe coder: foi deixando, à medida que os agentes
+acertavam. E reconheceu nisso um elemento do que a análise de acidentes chama de normalização do
+desvio: cada viagem que dá certo sem ninguém olhar a estrada faz parecer normal não olhar, até a
+viagem que não dá.</p>
 <p>Um sistema de que outras pessoas dependem é outra estrada: dados de clientes, pagamentos, alguém que
-precisa dele às três da manhã. A mesma tecnologia, o mesmo gesto de dizer o destino, numa estrada à
-noite com chuva, onde o custo de um erro que ninguém viu é de outras pessoas. A pergunta antes de
-soltar o volante não é "o sistema consegue?". É "onde eu estou, e quem paga se ele errar?".</p>
+precisa dele às três da manhã. A mesma tecnologia, o mesmo gesto de dizer o destino, só que à noite
+e com chuva. No aplicativo dos cardápios, Karpathy pegou o Claude ligando os pagamentos aos usuários
+pelo e-mail: quem pagasse com um endereço diferente do cadastro podia ficar sem os créditos que
+comprou. Ele estava olhando e mandou corrigir. Se não estivesse, o prejuízo seria do cliente. A
+pergunta antes de soltar o volante não é "o sistema consegue?". É "onde eu estou, e quem paga se ele
+errar?".</p>
 <h2>Supervisionado</h2>
 <p>Isso não é argumento para não usar. A pesquisa sobre automação alerta tanto para a desconfiança
 excessiva quanto para a confiança demasiada; o alvo é a confiança calibrada pelo que o sistema
