@@ -39,8 +39,8 @@ PAGE = """<!doctype html>
 <main>
 <p class="voltar"><a href="../">← Rascunhos em revisão</a></p>
 <aside class="rascunho" role="note">
-<strong>Rascunho em revisão</strong> ({versao}, {data}). Este texto não está finalizado: o título é
-provisório e ele ainda vai ser cortado. Leia como rascunho e mande seus comentários ao autor.
+<strong>Rascunho em revisão</strong> ({versao}, {data}). Este texto ainda pode mudar. Leia como
+rascunho e mande seus comentários ao autor.
 </aside>
 <article>
 <h1>{title_html}</h1>
