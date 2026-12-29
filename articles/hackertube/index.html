@@ -11,7 +11,7 @@
 <main>
 <p class="voltar"><a href="../">← Rascunhos em revisão</a></p>
 <aside class="rascunho" role="note">
-<strong>Rascunho em revisão</strong> (v0.4, 28/12/2026). Este texto ainda pode mudar. Leia como
+<strong>Rascunho em revisão</strong> (v0.4, 29/12/2026). Este texto ainda pode mudar. Leia como
 rascunho e mande seus comentários ao autor.
 </aside>
 <article>
@@ -157,33 +157,35 @@ explicou que não publicou o código do servidor porque era uma bagunça. A fran
 dele. A bagunça mostra a distância entre o HackerTube, um carro que já leva Karpathy até em casa, e
 o carro que ele construiria para emprestar a alguém, respondendo por isso.</p>
 <p>Deixar passar um erro porque o sistema não o sinalizou tem nome na literatura de automação: erro de
-omissão. E a confiança não serve de alarme. Num experimento publicado em 2023, com 47 pessoas, a
+omissão. E, quando o sistema não avisa, a sensação de que está tudo certo também não serve de
+alarme. Num experimento publicado em 2023, com 47 pessoas, a
 maioria estudantes, pesquisadores de Stanford viram que quem tinha um assistente de IA escreveu
 código menos seguro do que quem trabalhou sem ele, e saiu mais convencido de que o código estava
 seguro. O modelo era bem mais fraco que os de hoje. Mas, entre os que o usaram, quem escreveu código
-seguro tinha confiado menos nele.</p>
-<p>Para ser justo, a analogia é dura demais com o código. No carro supervisionado, retomar o controle é
+seguro tinha confiado menos no assistente.</p>
+<p>Vamos convir que a analogia é dura demais com o código. No carro supervisionado, retomar o controle é
 questão de segundos. Uma revisão de código não tem esse relógio, e o código tem marcha a ré: o
 controle de versão desfaz uma mudança ruim, e os testes e a revisão podem pegá-la antes da produção.
 O que não se desfaz é o estrago: dado vazado não volta. O risco, então, está menos na batida súbita
 do que no erro silencioso. O carro exige atenção contínua; o agente exige atenção deliberada, na
 hora certa: ao julgar se o caminho proposto leva ao destino ou o troca por outro, ao conferir se o
-trajeto seguiu o caminho e ao comparar a chegada com o destino. É menos dramático, e por isso mesmo
-mais fácil de pular.</p>
+trajeto seguiu o caminho e ao comparar a chegada com o destino. No carro, o erro costuma aparecer na
+hora; no código, é preciso ir procurá-lo. Procurar é menos dramático, e por isso mesmo mais fácil de
+pular.</p>
 <h2>Quem tira as mãos do volante desaprende a dirigir</h2>
 <p>Todo esse cenário me levou a outro texto, só que bem mais antigo. Em 1983, muito antes de haver
 carros autônomos nas ruas, a psicóloga Lisanne Bainbridge publicou "Ironies of Automation". Ela
 estudava operadores de salas de controle industriais, e uma das ironias do título continua atual:
 quem automatiza quer tirar de cena o humano, porque ele falha, mas deixa com ele justamente o que
-não soube automatizar. O operador vira monitor, num trabalho de duas partes: vigiar um sistema que
-quase nunca erra e assumir o controle quando ele erra.</p>
-<p>As duas partes são ingratas. <em>Vigiar</em>, porque ninguém sustenta a atenção por muito tempo diante de
+não soube automatizar. O operador vira monitor, com duas funções: <em>vigiar</em> um sistema que
+quase nunca erra e <em>assumir o controle</em> quando ele erra.</p>
+<p>As duas funções são ingratas. <em>Vigiar</em>, porque ninguém sustenta a atenção por muito tempo diante de
 algo em que quase nada acontece, como numa viagem monótona. E porque, se o sistema decide mais
 rápido e com mais critérios do que o humano, conferir cada decisão em tempo real fica impossível;
-resta julgar se o lugar aonde se chegou parece o destino. No código, pesa mais o segundo motivo. Dá
-para conferir depois, sem pressa, mas o agente entrega em minutos o que levaria dias para escrever,
-e ler tudo devolveria boa parte do tempo poupado. Quem só olha o resultado é como quem acorda no fim
-de uma viagem longa que não viu.</p>
+resta julgar se o lugar aonde se chegou parece o destino. No código, o que mais pesa é a
+rapidez com que o agente escreve. Dá para conferir depois, sem pressa, mas ele entrega em minutos o
+que uma pessoa levaria dias para escrever, e ler tudo devolveria boa parte do tempo poupado. Quem só
+olha o resultado é como quem acorda no fim de uma viagem longa que não viu.</p>
 <p><em>Assumir o controle</em> também é ingrato, porque a habilidade se perde com o desuso e faz falta justo
 quando algo já deu errado. E porque quem assume de repente não tem na cabeça o estado do sistema,
 como o motorista que pega o volante em movimento sem saber o que há em volta. Mesmo os operadores
