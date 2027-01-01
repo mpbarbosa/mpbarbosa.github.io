@@ -6,8 +6,8 @@ Uso:
 
 O artigo-pt.md é a fonte; esta página é derivada. O script:
 - tira os comentários HTML (notas de trabalho) e o blockquote de cabeçalho (meta do rascunho);
-- tira as tags <aprovado></aprovado>, que marcam parágrafos já fechados pelo autor, e para com
-  erro se elas estiverem desequilibradas;
+- tira as tags <aprovado></aprovado> e <aprovado_final></aprovado_final>, que marcam parágrafos já
+  fechados pelo autor, e para com erro se elas estiverem desequilibradas;
 - tira "(título provisório)" do título e põe um aviso de rascunho no topo;
 - troca "As fontes completas estão nos comentários." (convenção do LinkedIn) por um link para a
   lista de fontes no fim da página;
@@ -60,11 +60,12 @@ rascunho e mande seus comentários ao autor.
 
 def limpar(md: str) -> tuple[str, str]:
     md = re.sub(r"<!--.*?-->", "", md, flags=re.S)
-    # <aprovado></aprovado> marca parágrafos que o autor já fechou; é marca de trabalho, não sai.
-    abre, fecha = len(re.findall(r"<aprovado>", md)), len(re.findall(r"</aprovado>", md))
-    if abre != fecha:
-        raise SystemExit(f"tags <aprovado> desequilibradas: {abre} abrem, {fecha} fecham")
-    md = re.sub(r"</?aprovado>", "", md)
+    # Estas tags marcam parágrafos que o autor já fechou; são marca de trabalho, não saem.
+    for tag in ("aprovado", "aprovado_final"):
+        abre, fecha = md.count(f"<{tag}>"), md.count(f"</{tag}>")
+        if abre != fecha:
+            raise SystemExit(f"tags <{tag}> desequilibradas: {abre} abrem, {fecha} fecham")
+        md = re.sub(f"</?{tag}>", "", md)
     linhas = md.splitlines()
     titulo = ""
     corpo = []
