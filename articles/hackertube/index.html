@@ -11,7 +11,7 @@
 <main>
 <p class="voltar"><a href="../">← Rascunhos em revisão</a></p>
 <aside class="rascunho" role="note">
-<strong>Rascunho em revisão</strong> (v0.4, 01/01/2027). Este texto ainda pode mudar. Leia como
+<strong>Rascunho em revisão</strong> (v0.4, 02/01/2027). Este texto ainda pode mudar. Leia como
 rascunho e mande seus comentários ao autor.
 </aside>
 <article>
@@ -51,7 +51,7 @@ antes de seguir com a comparação. Não é um carro que dirige sozinho. É um s
 motorista: mantém o carro na faixa, ajusta a velocidade, muda de faixa e, na versão mais completa,
 segue a rota até o destino. Mas o motorista precisa estar atento e pronto para assumir o controle a
 qualquer momento (papel de monitor, não mais de piloto o tempo todo).</p>
-<p>Essa versão mais completa se chama <em>Full Self-Driving (Supervised)</em>, ou FSD. O que está entre parênteses tem uma razão. O
+<p>Essa versão mais completa se chama <em>Full Self-Driving (Supervised)</em>, ou FSD. O que está entre parênteses tem história. O
 nome era <em>Full Self-Driving Capability</em>, e a Tesla o mudou depois que o departamento de trânsito da
 Califórnia a acusou de propaganda enganosa. Em dezembro de 2025, o órgão concluiu que "Autopilot" e
 o nome antigo do FSD enganavam o consumidor; em fevereiro de 2026, a Tesla já tinha abandonado o
@@ -104,8 +104,8 @@ enquanto se anda, e decidir é a maior parte do trabalho.</p>
 quê: aquilo que se quer construir, para quem, e os critérios do que conta como pronto. O caminho é o
 como, no planejamento: a abordagem para chegar lá, como obter os dados, em que etapas o problema se divide, que peças se
 juntam. O trajeto é o como na execução, enquanto ela acontece: o código escrito, os comandos
-rodados, o sistema posto no ar. O planejado e o executado nem sempre coincidem. No carro de nível
-2, o motorista diz o destino, o GPS escolhe o caminho e o sistema faz o trajeto, com o motorista
+rodados, o sistema posto no ar. O planejado e o executado nem sempre coincidem. No Tesla com
+FSD, o motorista diz o destino, o GPS escolhe o caminho e o sistema faz o trajeto, com o motorista
 vigiando. Com um agente, quem percorre quase todo o trajeto é ele, e muitas vezes é ele quem propõe
 o caminho. A quem programa cabe decidir o destino, julgar o caminho e vigiar o trajeto.</p>
 <p>Isso já corrige a abertura. Lá, eu disse que sobra ao humano o papel de monitor. Sobra mais do que
@@ -128,10 +128,9 @@ que conta como recomendação? Um elogio de passagem? Um link sem explicação? 
 diferente, e todos cabem no pedido. Quem escolhe o caminho acaba escolhendo também o ponto de
 chegada. Isso não é defeito: muitas vezes é andando que se descobre aonde vale a pena ir. O problema
 é não notar a escolha, e chegar a um ponto que ninguém decidiu, ou até fora da região.</p>
-<p>À primeira vista, o HackerTube desmente que decidir seja a maior parte do trabalho: bastou uma frase
-para definir o destino. Na verdade, ela só delimitou uma região; o ponto exato de chegada dependeu
-de escolhas que o pedido não mostra. Se quem as fez foi o agente, esse trabalho não sumiu: mudou de
-mãos. A parte que ficou com o Karpathy exigia conhecer o Hacker News, para apostar que os
+<p>À primeira vista, o HackerTube desmente que decidir seja a maior parte do trabalho: bastou uma
+frase. Mas ela só delimitou a região. Se foi o agente quem escolheu o ponto exato, esse trabalho não
+sumiu: mudou de mãos. A parte que ficou com o Karpathy exigia conhecer o Hacker News, para apostar que os
 comentários filtrariam bem para ele; o próprio gosto ele já conhecia. Quem constrói para os outros,
 porém, precisa levantar os requisitos com os usuários. E julgar o caminho proposto pelo agente pede,
 a meu ver, outro conhecimento, o de quem já construiu coisas parecidas.</p>
@@ -147,7 +146,7 @@ porém, parecia importar menos: profissionais de outras áreas se saíam quase t
 ir?". E a resposta incômoda é que o "diga o destino" favorece justamente quem já conhecia a estrada:
 é quem percebe quando o caminho proposto não leva aonde se quer, ou quando muda, sem avisar, o
 próprio destino.</p>
-<h2>Chegar em algum lugar não é o mesmo que ter chegado ao destino desejado</h2>
+<h2>Chegar a algum lugar não é o mesmo que ter chegado ao destino desejado</h2>
 <p>O robotáxi da Waymo sabe quando chegou. Pode até parar a alguns passos da porta, mas o endereço está
 no mapa, e você vê quanto falta. No software, o fim do trajeto não é a chegada. O agente avisa que
 terminou, a página abre, os vídeos tocam, e o sistema pode estar num lugar que só se parece com o
@@ -158,7 +157,7 @@ altura, já decidiu o que conta como pronto, e confere.</p>
 perguntaram pela segurança, Karpathy contou que às vezes pede uma verificação ao próprio agente. E
 explicou que não publicou o código do servidor porque era uma bagunça. A franqueza conta a favor
 dele. A bagunça mostra a distância entre o HackerTube, um carro que já leva Karpathy até em casa, e
-o carro que ele construiria para emprestar a alguém, respondendo por isso.</p>
+o carro que ele entregaria a quem dependesse dele.</p>
 <p>Deixar passar um erro porque o sistema não o sinalizou tem nome na literatura de automação: erro de
 omissão. E, quando o sistema não avisa, a sensação de que está tudo certo vira uma zona de conforto.
 Num experimento publicado em 2023, com 47 pessoas, a
@@ -289,6 +288,7 @@ números e os elogios ao agente com esse desconto. As fontes estão <a href="#fo
 <li><a href="https://www.dmv.ca.gov/portal/?p=312464">California DMV. Decisão sobre o marketing do &quot;Autopilot&quot; da Tesla. Dez 2025.</a></li>
 <li><a href="https://www.cnbc.com/2025/12/16/california-judge-says-tesla-engaged-in-deceptive-autopilot-marketing-.html">CNBC. &quot;California judge says Tesla engaged in deceptive Autopilot marketing&quot;. 16 dez 2025.</a></li>
 <li><a href="https://www.sae.org/standards/content/j3016_202104/">SAE International. J3016_202104: Taxonomy and Definitions for Terms Related to Driving Automation Systems for On-Road Motor Vehicles. 2021.</a></li>
+<li><a href="https://sourcegraph.com/blog/levels-of-code-ai">Slack, Q. &quot;How we&#x27;re thinking about the levels of code AI&quot;. Sourcegraph, 4 out 2023.</a></li>
 <li><a href="https://waymo.com/blog/shorts/sfbasevereweather/">Waymo. Pausa do serviço na baía de São Francisco por tempestade. Nov 2026.</a></li>
 <li><a href="https://electrek.co/2026/01/22/tesla-starts-robotaxi-rides-without-safety-monitor-in-austin-what-you-need-to-know/">Electrek. Início das corridas de robotáxi da Tesla sem monitor de segurança, em Austin. 22 jan 2026.</a></li>
 <li><a href="https://www.insurancejournal.com/news/national/2026/02/23/859068.htm">Insurance Journal/Reuters. &quot;Judge Upholds $243M Verdict Against Tesla Over Fatal Autopilot Crash&quot;. 23 fev 2026.</a></li>
@@ -299,6 +299,7 @@ números e os elogios ao agente com esse desconto. As fontes estão <a href="#fo
 <li><a href="https://www.anthropic.com/research/claude-code-expertise">Hitzig, Z. et al. &quot;Agentic Coding and Persistent Returns to Expertise&quot;. Anthropic, 16 jun 2026.</a></li>
 <li><a href="https://doi.org/10.1006/ijhc.1999.0252">Skitka, L. J., Mosier, K. L. &amp; Burdick, M. &quot;Does Automation Bias Decision-Making?&quot;. International Journal of Human-Computer Studies, 51(5), 991–1006, 1999.</a></li>
 <li><a href="https://arxiv.org/abs/2211.03622">Perry, N., Srivastava, M., Kumar, D. &amp; Boneh, D. &quot;Do Users Write More Insecure Code with AI Assistants?&quot;. ACM CCS &#x27;23, 2023.</a></li>
+<li><a href="https://doi.org/10.1177/0018720816685832">Eriksson, A. &amp; Stanton, N. A. &quot;Takeover Time in Highly Automated Vehicles: Noncritical Transitions to and from Manual Control&quot;. Human Factors, 59(4), 689–705, 2017.</a></li>
 <li><a href="https://doi.org/10.1016/0005-1098(83)90046-8">Bainbridge, L. &quot;Ironies of Automation&quot;. Automatica, 19(6), 775–779, 1983.</a></li>
 <li><a href="https://www.anthropic.com/research/AI-assistance-coding-skills">Shen, J. H. &amp; Tamkin, A. &quot;How AI Assistance Impacts the Formation of Coding Skills&quot;. Anthropic, 29 jan 2026.</a></li>
 <li><a href="https://simonwillison.net/2026/May/6/vibe-coding-and-agentic-engineering/">Willison, S. &quot;Vibe coding and agentic engineering are getting closer than I&#x27;d like&quot;. 6 mai 2026.</a></li>
