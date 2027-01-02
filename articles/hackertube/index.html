@@ -41,10 +41,10 @@ Nos dois casos, o que sobra ao humano, motorista ou desenvolvedor, é o papel de
 <p>Karpathy, aliás, conhece os dois lados da analogia. Na Tesla, entre 2017 e 2022, esteve à frente da
 visão computacional do Autopilot. Passou anos trabalhando para que bastasse dizer para onde ir e o
 carro cuidasse do resto. Dá para ler a construção do HackerTube como o dia em que o agente de código
-cumpriu a promessa que o carro da garagem ainda não cumpriu: "diga o destino e solte o volante".</p>
+cumpriu a promessa que o Tesla à venda ainda não cumpriu: "diga o destino e solte o volante".</p>
 <p>Eu uso o mesmo ferramental todos os dias, e a analogia me parecia boa. Será que eu tinha encontrado
 a resposta para a minha dúvida? Perfeita (SQN). Porque o carro que a gente imagina
-quando fala em "Tesla que dirige sozinho" não é o carro que a Tesla vende realmente hoje.</p>
+quando fala em "Tesla que dirige sozinho" não é o carro que a Tesla realmente vende hoje.</p>
 <h2>O carro que de fato existe</h2>
 <p>A imagem da analogia começou errada. Então vamos descobrir qual Tesla anda pelas ruas do mundo real
 antes de seguir com a comparação. Não é um carro que dirige sozinho. É um sistema de assistência ao
@@ -90,6 +90,9 @@ culpa por um acidente fatal com o Autopilot. A Tesla recorre.</p>
 volante do desenvolvimento quando o tempo fecha. O agente me deixa dizer o destino, mas quem
 vigia o trajeto e responde por ele sou eu. É um nível 2 que o imaginário trata como nível 5, como já faz com o
 Tesla que se guarda na garagem.</p>
+<p>Aqui a contradição do começo volta de outra forma. O agente assume cada vez mais tarefas, mas a
+responsabilidade não vai junto com elas: faço menos e respondo pelo mesmo tanto. E, para responder
+por uma viagem que outro faz, preciso ao menos saber para onde ela vai.</p>
 <h2>O destino no desenvolvimento não é exato como um endereço no mundo real</h2>
 <p>No carro, dizer o destino é a parte fácil. É só um ponto no mapa, que já existe antes de você sair
 de casa. A dificuldade está no trajeto: o trânsito, o pedestre fora da faixa, a obra que não estava
@@ -97,18 +100,16 @@ no mapa.</p>
 <p>No software, é quase o contrário. O destino não existe claramente antes de começar a viagem.
 Iniciamos o desenvolvimento sem saber ao certo para onde estamos indo. O destino vai sendo decidido e ajustado
 enquanto se anda, e decidir é a maior parte do trabalho.</p>
-<p>Vale separar três coisas que a imagem do "diga o destino" junta. O destino é o quê: aquilo que se
-quer construir, para quem, e o que conta como pronto. O caminho é o como, no planejamento: a
-abordagem para chegar lá, como obter os dados, em que etapas o problema se divide, que peças se
+<p>Nesta altura, vale a pena separar três coisas que a imagem do "diga o destino" junta. O destino é o
+quê: aquilo que se quer construir, para quem, e os critérios do que conta como pronto. O caminho é o
+como, no planejamento: a abordagem para chegar lá, como obter os dados, em que etapas o problema se divide, que peças se
 juntam. O trajeto é o como na execução, enquanto ela acontece: o código escrito, os comandos
 rodados, o sistema posto no ar. O planejado e o executado nem sempre coincidem. No carro de nível
 2, o motorista diz o destino, o GPS escolhe o caminho e o sistema faz o trajeto, com o motorista
 vigiando. Com um agente, quem percorre quase todo o trajeto é ele, e muitas vezes é ele quem propõe
-o caminho. A quem programa cabe decidir o destino, julgar o caminho e vigiar o trajeto, pelo qual é
-responsável mesmo quando quem o percorre é o agente.</p>
+o caminho. A quem programa cabe decidir o destino, julgar o caminho e vigiar o trajeto.</p>
 <p>Isso já corrige a abertura. Lá, eu disse que sobra ao humano o papel de monitor. Sobra mais do que
-isso: além de vigiar o trajeto, é preciso decidir o destino e julgar o caminho. Vigiar é só uma das
-três tarefas.</p>
+isso: vigiar é só uma das três tarefas.</p>
 <p>Basta reler o post com essa divisão. O pedido do Karpathy cabe numa frase: um YouTube só com vídeos
 recomendados em comentários do Hacker News. A frase é toda destino. Escolhe a fonte (o Hacker News,
 e não o Reddit ou uma lista de especialistas) e quem recomenda (pessoas, e não métricas de
@@ -138,11 +139,11 @@ outro conhecimento, o de quem já construiu coisas parecidas.</p>
 decisões em dois tipos. As de planejamento (o que fazer, que abordagem seguir, o que conta como
 pronto) são, na linguagem deste texto, o destino e o caminho. As de execução (que arquivos mudar,
 que código escrever, que comandos rodar) são o trajeto. Os usuários tomavam cerca de 70% das
-primeiras e só cerca de 20% das segundas. E quem mostrava algum domínio do assunto tinha quase o
+primeiras e só cerca de 20% das segundas. E quem mostrava algum domínio do assunto tinha cerca do
 dobro da taxa de sucesso de quem era novato nele. Isso não prova que uma coisa cause a outra, mas
 sugere que conhecer a estrada é, antes de tudo, entender o problema a resolver. Saber programar
 parecia importar menos: profissionais de outras áreas se saíam quase tão bem quanto os de software.</p>
-<p>A pergunta, então, muda. "A IA programa sozinha?" interessa menos do que "quem sabe dizer para onde
+<p>A pergunta, então, deixa de ser "a IA programa sozinha?" e passa a ser "quem sabe dizer para onde
 ir?". E a resposta incômoda é que o "diga o destino" favorece justamente quem já conhecia a estrada:
 é quem percebe quando o caminho proposto não leva aonde se quer, ou quando muda, sem avisar, o
 próprio destino.</p>
@@ -261,7 +262,7 @@ supervisionado.</p>
 <p>E a dúvida do começo, aprofundar-me numa área ou seguir pela formação generalista? Escolho me
 aprofundar, mas não pelo motivo que eu tinha. Eu pensava em escrever prompts mais especializados, e
 o prompt é justamente a parte que vem ficando mais simples. O que continua fazendo falta é conhecer
-a estrada. Bainbridge abre o próprio texto com essa ironia: quanto mais avançado o sistema
+a estrada. Bainbridge abre o próprio texto com outra ironia: quanto mais avançado o sistema
 automático, mais crucial pode ser a contribuição do humano.</p>
 <p>A outra opção também tem sua razão. Faz sentido deixar ao agente as tarefas que ele já consegue
 assumir, e a profundidade de que falo não é a de um especialista. Naquele estudo de junho, a maior
